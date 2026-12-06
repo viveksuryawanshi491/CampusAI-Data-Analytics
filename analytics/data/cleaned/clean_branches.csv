@@ -1,0 +1,9 @@
+branch_id,branch_name,data_origin
+Common,First Year (Common),actual_codebase
+CE,Computer Engineering,actual_codebase
+AIML,AI & Machine Learning,actual_codebase
+IT,Information Technology,actual_codebase
+EXTC,Electronics & Telecomm.,actual_codebase
+Electrical,Electrical Engineering,actual_codebase
+Civil,Civil Engineering,actual_codebase
+Mechanical,Mechanical Engineering,actual_codebase

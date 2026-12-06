@@ -1,0 +1,616 @@
+{
+  "data_provenance_note": "PYQ syllabus/questions include actual_codebase records from src/data/academicData.js and src/components/PYQs.jsx; multi-user activity and AI telemetry are clearly tagged synthetic_simulation unless localStorage export was provided.",
+  "pyq_analysis": {
+    "total_pyq_records": 209,
+    "actual_codebase_records": 78,
+    "synthetic_simulation_records": 131,
+    "unique_questions": 104,
+    "repeated_questions_count": 26,
+    "marks_statistics_numpy": {
+      "count": 131,
+      "min": 2.0,
+      "p25": 5.0,
+      "median_p50": 5.0,
+      "mean": 6.24,
+      "p75": 10.0,
+      "iqr": 5.0,
+      "p90": 10.0,
+      "p95": 10.0,
+      "p99": 10.0,
+      "max": 10.0,
+      "std_dev": 3.17
+    },
+    "top_15_repeated_questions": [
+      {
+        "question_text": "Differentiate between Stack and Queue with applications.",
+        "subject_name": "Data Structures",
+        "branch_id": "CE",
+        "topic": "Data Structures & Trees",
+        "appearance_count": 7,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",
+        "subject_name": "Operating Systems",
+        "branch_id": "IT",
+        "topic": "Operating Systems",
+        "appearance_count": 7,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "State and prove Thevenin's Theorem with numerical example.",
+        "subject_name": "Network Theory",
+        "branch_id": "EXTC",
+        "topic": "Electronics & Control",
+        "appearance_count": 7,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "State and derive Bernoulli's Equation with assumptions.",
+        "subject_name": "Fluid Mechanics",
+        "branch_id": "Mechanical",
+        "topic": "Mechanical & Thermal",
+        "appearance_count": 7,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Differentiate between Process and Thread. State Deadlock conditions.",
+        "subject_name": "Operating Systems",
+        "branch_id": "CE",
+        "topic": "Operating Systems",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Differentiate between List, Tuple, and Dictionary in Python.",
+        "subject_name": "Python Programming",
+        "branch_id": "AIML",
+        "topic": "Python Programming",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Explain Vanishing Gradient Problem and ReLU/Residual fixes.",
+        "subject_name": "Deep Learning",
+        "branch_id": "AIML",
+        "topic": "Deep Learning",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Explain BERT Architecture and Masked Language Modeling.",
+        "subject_name": "Natural Language Processing",
+        "branch_id": "AIML",
+        "topic": "Natural Language Processing",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Find Rank of Matrix using Echelon form and Normal form.",
+        "subject_name": "Engineering Mathematics I",
+        "branch_id": "Common",
+        "topic": "Engineering Mathematics",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Draw Stress Strain Curve for ductile material and mark salient points.",
+        "subject_name": "Strength of Materials",
+        "branch_id": "Civil",
+        "topic": "Civil & Structural",
+        "appearance_count": 6,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Explain Virtual Memory and Demand Paging with page fault handling.",
+        "subject_name": "Operating Systems",
+        "branch_id": "CE",
+        "topic": "Operating Systems",
+        "appearance_count": 5,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",
+        "subject_name": "Database Management Systems",
+        "branch_id": "CE",
+        "topic": "Database Design & SQL",
+        "appearance_count": 5,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Compare SQL vs NoSQL databases for modern web apps.",
+        "subject_name": "Database Management Systems",
+        "branch_id": "CE",
+        "topic": "Database Design & SQL",
+        "appearance_count": 5,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Differentiate between TCP and UDP headers and reliability.",
+        "subject_name": "Computer Networks",
+        "branch_id": "CE",
+        "topic": "Computer & Wireless Networks",
+        "appearance_count": 5,
+        "data_origin": "synthetic_simulation"
+      },
+      {
+        "question_text": "Differentiate between DFA and NFA with conversion example.",
+        "subject_name": "Theoretical Computer Science",
+        "branch_id": "CE",
+        "topic": "Automata & Formal Languages",
+        "appearance_count": 5,
+        "data_origin": "synthetic_simulation"
+      }
+    ],
+    "top_10_subjects_by_pyqs": [
+      [
+        "Operating Systems",
+        21
+      ],
+      [
+        "Data Structures",
+        18
+      ],
+      [
+        "Database Management Systems",
+        16
+      ],
+      [
+        "Deep Learning",
+        14
+      ],
+      [
+        "Computer Networks",
+        11
+      ],
+      [
+        "Machine Learning",
+        11
+      ],
+      [
+        "Network Theory",
+        9
+      ],
+      [
+        "Engineering Mathematics I",
+        8
+      ],
+      [
+        "Python Programming",
+        8
+      ],
+      [
+        "Natural Language Processing",
+        8
+      ]
+    ],
+    "year_wise_trends": [
+      [
+        2021,
+        24
+      ],
+      [
+        2022,
+        30
+      ],
+      [
+        2023,
+        33
+      ],
+      [
+        2024,
+        31
+      ],
+      [
+        2025,
+        13
+      ]
+    ],
+    "top_12_topics": [
+      [
+        "Operating Systems",
+        27
+      ],
+      [
+        "Data Structures & Trees",
+        17
+      ],
+      [
+        "Database Design & SQL",
+        16
+      ],
+      [
+        "Computer & Wireless Networks",
+        13
+      ],
+      [
+        "Deep Learning",
+        13
+      ],
+      [
+        "Mechanical & Thermal",
+        13
+      ],
+      [
+        "Electronics & Control",
+        11
+      ],
+      [
+        "Engineering Mathematics",
+        10
+      ],
+      [
+        "Machine Learning & Stats",
+        10
+      ],
+      [
+        "Electrical & Power",
+        10
+      ],
+      [
+        "Civil & Structural",
+        10
+      ],
+      [
+        "Automata & Formal Languages",
+        8
+      ]
+    ]
+  },
+  "student_activity_analysis": {
+    "total_registered_students": 120,
+    "active_students": 120,
+    "activation_rate_pct": 100.0,
+    "total_activity_events": 1800,
+    "daily_active_users_numpy": {
+      "count": 95,
+      "min": 9.0,
+      "p25": 14.0,
+      "median_p50": 18.0,
+      "mean": 17.73,
+      "p75": 21.0,
+      "iqr": 7.0,
+      "p90": 24.0,
+      "p95": 25.3,
+      "p99": 27.06,
+      "max": 28.0,
+      "std_dev": 4.65
+    },
+    "session_duration_sec_numpy": {
+      "count": 1800,
+      "min": 10.0,
+      "p25": 127.0,
+      "median_p50": 188.0,
+      "mean": 189.48,
+      "p75": 252.0,
+      "iqr": 125.0,
+      "p90": 310.1,
+      "p95": 347.0,
+      "p99": 401.04,
+      "max": 579.0,
+      "std_dev": 91.49
+    },
+    "feature_usage": [
+      [
+        "PYQ Explorer",
+        572
+      ],
+      [
+        "Doubt Solver",
+        413
+      ],
+      [
+        "Smart Notes",
+        363
+      ],
+      [
+        "Floating Chat",
+        157
+      ],
+      [
+        "Strategy",
+        123
+      ],
+      [
+        "Study Tracker",
+        99
+      ],
+      [
+        "Emergency Mode",
+        73
+      ]
+    ],
+    "top_10_popular_subjects": [
+      [
+        "Engineering Mathematics III",
+        73
+      ],
+      [
+        "Engineering Mathematics IV",
+        68
+      ],
+      [
+        "Engineering Drawing",
+        53
+      ],
+      [
+        "Mini Project",
+        51
+      ],
+      [
+        "Engineering Mathematics II",
+        47
+      ],
+      [
+        "Engineering Mathematics I",
+        46
+      ],
+      [
+        "Environmental Studies",
+        39
+      ],
+      [
+        "Machine Learning",
+        37
+      ],
+      [
+        "Programming in C",
+        36
+      ],
+      [
+        "Artificial Intelligence",
+        36
+      ]
+    ],
+    "peak_study_hours_top5": [
+      [
+        21,
+        151
+      ],
+      [
+        19,
+        150
+      ],
+      [
+        18,
+        124
+      ],
+      [
+        20,
+        124
+      ],
+      [
+        16,
+        116
+      ]
+    ],
+    "search_activity": {
+      "total_searches": 434,
+      "zero_result_searches": 41,
+      "zero_result_rate_pct": 9.45,
+      "top_10_queries": [
+        [
+          "thevenin theorem",
+          28
+        ],
+        [
+          "8086 architecture",
+          28
+        ],
+        [
+          "quicksort",
+          28
+        ],
+        [
+          "backpropagation",
+          27
+        ],
+        [
+          "bernoulli equation",
+          27
+        ],
+        [
+          "a* algorithm",
+          25
+        ],
+        [
+          "osi model",
+          24
+        ],
+        [
+          "rank of matrix",
+          23
+        ],
+        [
+          "tcp vs udp",
+          22
+        ],
+        [
+          "cnn architecture",
+          22
+        ]
+      ]
+    }
+  },
+  "ai_usage_analysis": {
+    "total_ai_requests": 1400,
+    "successful_requests": 1303,
+    "failed_requests": 97,
+    "overall_success_rate_pct": 93.07,
+    "overall_latency_ms_numpy": {
+      "count": 1400,
+      "min": 180.0,
+      "p25": 618.79,
+      "median_p50": 861.41,
+      "mean": 1135.75,
+      "p75": 1574.92,
+      "iqr": 956.13,
+      "p90": 2073.74,
+      "p95": 2335.93,
+      "p99": 3144.49,
+      "max": 9105.27,
+      "std_dev": 745.99
+    },
+    "provider_breakdown": {
+      "Groq": {
+        "total_requests": 790,
+        "successful_requests": 746,
+        "failed_requests": 44,
+        "success_rate_pct": 94.43,
+        "latency_outliers_z_gt_2_5": 19,
+        "response_time_ms_numpy": {
+          "count": 790,
+          "min": 180.0,
+          "p25": 528.59,
+          "median_p50": 639.17,
+          "mean": 699.07,
+          "p75": 785.94,
+          "iqr": 257.35,
+          "p90": 910.52,
+          "p95": 1036.44,
+          "p99": 3093.67,
+          "max": 4458.57,
+          "std_dev": 401.74
+        },
+        "tokens_per_success_numpy": {
+          "count": 746,
+          "min": 80.0,
+          "p25": 324.25,
+          "median_p50": 457.5,
+          "mean": 455.56,
+          "p75": 583.0,
+          "iqr": 258.75,
+          "p90": 711.5,
+          "p95": 773.75,
+          "p99": 925.1,
+          "max": 1010.0,
+          "std_dev": 189.79
+        }
+      },
+      "Gemini": {
+        "total_requests": 266,
+        "successful_requests": 245,
+        "failed_requests": 21,
+        "success_rate_pct": 92.11,
+        "latency_outliers_z_gt_2_5": 1,
+        "response_time_ms_numpy": {
+          "count": 266,
+          "min": 580.78,
+          "p25": 1493.28,
+          "median_p50": 1805.03,
+          "mean": 1865.17,
+          "p75": 2141.64,
+          "iqr": 648.36,
+          "p90": 2540.15,
+          "p95": 2757.19,
+          "p99": 3177.09,
+          "max": 9105.27,
+          "std_dev": 677.64
+        },
+        "tokens_per_success_numpy": {
+          "count": 245,
+          "min": 80.0,
+          "p25": 349.0,
+          "median_p50": 477.0,
+          "mean": 483.65,
+          "p75": 620.0,
+          "iqr": 271.0,
+          "p90": 766.8,
+          "p95": 820.6,
+          "p99": 913.92,
+          "max": 932.0,
+          "std_dev": 197.48
+        }
+      },
+      "OpenAI": {
+        "total_requests": 344,
+        "successful_requests": 312,
+        "failed_requests": 32,
+        "success_rate_pct": 90.7,
+        "latency_outliers_z_gt_2_5": 4,
+        "response_time_ms_numpy": {
+          "count": 344,
+          "min": 347.59,
+          "p25": 1247.88,
+          "median_p50": 1476.66,
+          "mean": 1574.56,
+          "p75": 1828.21,
+          "iqr": 580.33,
+          "p90": 2135.8,
+          "p95": 2268.15,
+          "p99": 4662.01,
+          "max": 8116.91,
+          "std_dev": 706.3
+        },
+        "tokens_per_success_numpy": {
+          "count": 312,
+          "min": 80.0,
+          "p25": 328.0,
+          "median_p50": 460.5,
+          "mean": 460.37,
+          "p75": 591.0,
+          "iqr": 263.0,
+          "p90": 704.9,
+          "p95": 776.9,
+          "p99": 861.9,
+          "max": 1024.0,
+          "std_dev": 190.37
+        }
+      }
+    },
+    "model_comparison": [
+      {
+        "provider": "Groq",
+        "model_name": "llama-3.3-70b-versatile",
+        "total_requests": 790,
+        "share_pct": 56.43,
+        "success_rate_pct": 94.43,
+        "mean_latency_ms": 699.07,
+        "median_latency_ms": 639.17,
+        "p95_latency_ms": 1036.44
+      },
+      {
+        "provider": "OpenAI",
+        "model_name": "gpt-4o-mini",
+        "total_requests": 344,
+        "share_pct": 24.57,
+        "success_rate_pct": 90.7,
+        "mean_latency_ms": 1574.56,
+        "median_latency_ms": 1476.66,
+        "p95_latency_ms": 2268.15
+      },
+      {
+        "provider": "Gemini",
+        "model_name": "gemini-pro",
+        "total_requests": 266,
+        "share_pct": 19.0,
+        "success_rate_pct": 92.11,
+        "mean_latency_ms": 1865.17,
+        "median_latency_ms": 1805.03,
+        "p95_latency_ms": 2757.19
+      }
+    ],
+    "failure_reasons": [
+      [
+        "INVALID_JSON",
+        29
+      ],
+      [
+        "API_QUOTA_EXCEEDED",
+        27
+      ],
+      [
+        "TIMEOUT_504",
+        21
+      ],
+      [
+        "RATE_LIMIT_429",
+        20
+      ]
+    ],
+    "daily_correlations_numpy": {
+      "activity_vs_ai_requests_pearson_r": -0.0477,
+      "activity_vs_searches_pearson_r": 0.4899
+    }
+  }
+}

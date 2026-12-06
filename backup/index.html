@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusNotes AI Academic Assistant</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #resultsArea, #resultsArea * {
+                visibility: visible;
+            }
+            #resultsArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border: none;
+            }
+            /* Hide the title of the results section container if needed, or keep it. 
+               We specifically want the paper div to look good. */
+            header, footer, #selectionForm, .print\:hidden {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-6 shadow-lg">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl font-bold mb-2">CampusNotes AI Academic Assistant</h1>
+            <p class="text-blue-100 text-sm md:text-base">Exclusive Exam Prep for First to Fourth Year Students</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Left Sidebar: Controls -->
+            <div class="lg:col-span-1 bg-white p-6 rounded-xl shadow-md h-fit border border-slate-200">
+                <h2 class="text-xl font-semibold text-slate-800 mb-4 border-b pb-2">Select Your Details</h2>
+                
+                <form id="selectionForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Year</label>
+                        <select id="yearSelect" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">-- Select Year --</option>
+                            <option value="1">First Year (FE)</option>
+                            <option value="2">Second Year (SE)</option>
+                            <option value="3">Third Year (TE)</option>
+                            <option value="4">Fourth Year (BE)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Branch</label>
+                        <select id="branchSelect" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="CSE">Computer Engineering</option>
+                            <option value="IT">Information Technology</option>
+                            <option value="ENTC">Electronics & Telecom</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Semester</label>
+                        <select id="semesterSelect" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" disabled>
+                            <option value="">-- Select Semester --</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Subject</label>
+                        <select id="subjectSelect" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" disabled>
+                            <option value="">-- Select Subject --</option>
+                        </select>
+                    </div>
+
+                    <div class="pt-4 space-y-2">
+                        <button type="button" id="btnQuestions" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition shadow-sm disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                            📝 Get Master Expected Questions
+                        </button>
+                        <button type="button" id="btnTheory" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2 rounded-lg transition shadow-sm disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                            📖 Important Theory Concepts
+                        </button>
+                        <button type="button" id="btnPaper" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 rounded-lg transition shadow-sm disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                            📄 Generate Mock Paper
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Content: Display Area -->
+            <div class="lg:col-span-2 space-y-6">
+                
+                <!-- Chat / Quick Query Section -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-slate-200">
+                    <h2 class="text-xl font-semibold text-slate-800 mb-3">Quick Syllabus Query</h2>
+                    <div class="flex gap-2">
+                        <input type="text" id="queryInput" placeholder="Ask specific questions (e.g., 'Explain Newton's Law' or 'Define OOPS')" class="flex-grow bg-slate-50 border border-slate-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <button id="btnQuery" class="bg-slate-800 hover:bg-slate-900 text-white px-6 py-2 rounded-lg transition">Ask AI</button>
+                    </div>
+                </div>
+
+                <!-- Results Output -->
+                <div id="resultsArea" class="bg-white p-8 rounded-xl shadow-md border border-slate-200 min-h-[400px]">
+                    <div class="h-full flex flex-col items-center justify-center text-slate-400">
+                        <svg class="w-16 h-16 mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <p class="text-lg text-center">Select your academic details or ask a question<br>to generate study material.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-6 text-center text-sm">
+        <p>&copy; 2026 CampusNotes AI Academic Assistant. Focused on Official Syllabus.</p>
+    </footer>
+
+    <!-- JavaScript Data and Logic -->
+    <script>
+        // --- Mock Data Store ---
+        const academicData = {
+            subjects: {
+                "1": { // Year 1
+                    "1": { // Semester 1
+                        "Engineering Physics": {
+                            questions: [
+                                "Explain the interference of light in thin films and derive the condition for constructive and destructive interference.",
+                                "What is the piezoelectric effect? Explain the construction and working of a piezoelectric generator.",
+                                "Derive Schrödinger's time-independent wave equation.",
+                                "Explain the concept of Hall Effect and derive the expression for Hall Coefficient.",
+                                "Discuss the phenomenon of Superconductivity and Type I & Type II superconductors."
+                            ],
+                            concepts: [
+                                { title: "Heisenberg's Uncertainty Principle", desc: "It is impossible to measure both position and momentum of a particle simultaneously with arbitrary precision." },
+                                { title: "Laser Action", desc: "Population inversion and stimulated emission are the key conditions required for laser action." },
+                                { title: "Quantum Tunneling", desc: "A phenomenon where a particle tunnels through a barrier that it classically could not surmount." }
+                            ]
+                        },
+                        "Engineering Mathematics-I": {
+                            questions: [
+                                "Find the rank of the matrix using Echelon form.",
+                                "Solve the system of linear equations using Gauss-Seidel method.",
+                                "Expand log(1+x) using Maclaurin's series.",
+                                "Find the Eigenvalues and Eigenvectors of the given matrix.",
+                                "If u = x^2 + y^2, prove that x(du/dx) + y(du/dy) = 2u (Euler's Theorem)."
+                            ],
+                            concepts: [
+                                { title: "Rank of Matrix", desc: "The maximum number of linearly independent row or column vectors in the matrix." },
+                                { title: "Partial Differentiation", desc: "differentiation of a function of several variables with respect to one variable, holding others constant." }
+                            ]
+                        }
+                    },
+                    "2": { // Semester 2
+                        "Engineering Chemistry": {
+                            questions: ["Explain the Zeolite process for water softening.", "Describe the construction and working of a standard hydrogen electrode.", "Explain the mechanism of electrochemical corrosion."],
+                            concepts: [{ title: "Green Chemistry", desc: "Design of chemical products and processes that reduce or eliminate the use or generation of hazardous substances." }]
+                        }
+                    }
+                },
+                "2": { // Year 2
+                    "3": { // Semester 3 (CSE)
+                        "Data Structures": {
+                            questions: [
+                                "Explain the difference between Singly Linked List and Doubly Linked List with code snippets.",
+                                "Convert the given Infix expression to Postfix using Stack.",
+                                "Explain Graph Traversal algorithms (BFS and DFS) with examples.",
+                                "What is Hashing? Explain collision resolution techniques.",
+                                "Write an algorithm for Quick Sort and analyze its time complexity."
+                            ],
+                            concepts: [
+                                { title: "Stack ADT", desc: "LIFO (Last In First Out) structure used for recursion, expression parsing, etc." },
+                                { title: "Binary Search Tree", desc: "A tree where left child < parent < right child, allowing efficient searching." }
+                            ]
+                        },
+                        "Digital Logic": {
+                            questions: ["Design a 4-bit Full Adder using logic gates.", "Explain the working of a JK Flip-Flop and its race-around condition.", "Minimize the following boolean function using K-Map."],
+                            concepts: [{ title: "K-Map", desc: "A method to simplify boolean algebra expressions." }]
+                        }
+                    },
+                    "4": { // Semester 4
+                         "Microprocessors": {
+                            questions: ["Explain the architecture of 8086 microprocessor.", "Differentiate between real mode and protected mode.", "Explain the interrupt structure of 8086."],
+                            concepts: [{ title: "Pipelining", desc: "Technique where multiple instructions are overlapped in execution." }]
+                        }
+                    }
+                },
+                "3": { // Year 3
+                    "5": { // Semester 5
+                        "Database Management Systems": {
+                            questions: [
+                                "Explain the ACID properties of transactions in detail.",
+                                "Draw an ER diagram for a Library Management System.",
+                                "Differentiate between 3NF and BCNF with examples.",
+                                "Explain the architecture of a DBMS.",
+                                "Write a SQL query to perform INNER JOIN and LEFT JOIN."
+                            ],
+                            concepts: [
+                                { title: "Normalization", desc: "Process of organizing data to reduce redundancy and improve data integrity." },
+                                { title: "Transaction", desc: "A logical unit of work that must be either entirely completed or entirely aborted." }
+                            ]
+                        },
+                        "Theory of Computation": {
+                             questions: ["Construct a DFA that accepts strings ending with '101'.", "Explain the Chomsky Hierarchy of languages.", "Convert the given NFA to DFA."],
+                             concepts: [{ title: "Turing Machine", desc: "A mathematical model of computation that defines an abstract machine." }]
+                        }
+                    },
+                    "6": { // Semester 6
+                        "Operating Systems": {
+                            questions: ["Explain the difference between Process and Thread.", "Describe the Round Robin scheduling algorithm.", "What is Deadlock? Explain the necessary conditions for deadlock."],
+                            concepts: [{ title: "Virtual Memory", desc: "A storage allocation scheme where secondary memory can be addressed as though it were part of main memory." }]
+                        }
+                    }
+                },
+                "4": { // Year 4
+                    "7": { // Semester 7
+                        "Artificial Intelligence": {
+                            questions: [
+                                "Explain the A* search algorithm with an example.",
+                                "Differentiate between Supervised and Unsupervised learning.",
+                                "Explain the architecture of an Expert System.",
+                                "What is a Neural Network? Explain the concept of Backpropagation.",
+                                "Define NLP and its applications."
+                            ],
+                            concepts: [
+                                { title: "Heuristic Search", desc: "A search technique that employs a practical method not guaranteed to be optimal but sufficient for reaching an immediate goal." },
+                                { title: "Machine Learning", desc: "Subset of AI focusing on the use of data and algorithms to imitate the way that humans learn." }
+                            ]
+                        }
+                    },
+                    "8": { // Semester 8
+                        "Cloud Computing": {
+                            questions: ["Explain the NIST Cloud Computing Reference Architecture.", "Compare SaaS, PaaS, and IaaS service models.", "What is Virtualization? Explain its types."],
+                            concepts: [{ title: "Scalability", desc: "The ability of a system to handle a growing amount of work by adding resources to the system." }]
+                        }
+                    }
+                }
+            }
+        };
+
+        // --- DOM Elements ---
+        const yearSelect = document.getElementById('yearSelect');
+        const semesterSelect = document.getElementById('semesterSelect');
+        const subjectSelect = document.getElementById('subjectSelect');
+        const branchSelect = document.getElementById('branchSelect');
+        const btnQuestions = document.getElementById('btnQuestions');
+        const btnTheory = document.getElementById('btnTheory');
+        const btnPaper = document.getElementById('btnPaper');
+        const resultsArea = document.getElementById('resultsArea');
+        const queryInput = document.getElementById('queryInput');
+        const btnQuery = document.getElementById('btnQuery');
+
+        // --- Helper Functions ---
+        function clearResults() {
+            resultsArea.innerHTML = `
+                <div class="h-full flex flex-col items-center justify-center text-slate-400 min-h-[300px]">
+                    <p class="text-lg text-center">Content Loading...</p>
+                </div>
+            `;
+        }
+
+        function displayContent(title, contentHTML) {
+            resultsArea.innerHTML = `
+                <div class="animate-fade-in">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4 border-b pb-2 border-slate-200">${title}</h3>
+                    <div class="prose max-w-none text-slate-700">
+                        ${contentHTML}
+                    </div>
+                </div>
+            `;
+        }
+
+        function getCurrentSubjectData() {
+            const year = yearSelect.value;
+            const sem = semesterSelect.value;
+            const subject = subjectSelect.value;
+            if (academicData.subjects[year] && academicData.subjects[year][sem] && academicData.subjects[year][sem][subject]) {
+                return academicData.subjects[year][sem][subject];
+            }
+            return null;
+        }
+
+        // --- Event Listeners ---
+
+        // 1. Year Change -> Populate Semester
+        yearSelect.addEventListener('change', () => {
+            semesterSelect.innerHTML = '<option value="">-- Select Semester --</option>';
+            subjectSelect.innerHTML = '<option value="">-- Select Subject --</option>';
+            subjectSelect.disabled = true;
+            
+            const year = parseInt(yearSelect.value);
+            if (year) {
+                const startSem = (year - 1) * 2 + 1;
+                const endSem = startSem + 1;
+                
+                // Add options
+                semesterSelect.innerHTML += `<option value="${startSem}">Semester ${startSem}</option>`;
+                semesterSelect.innerHTML += `<option value="${endSem}">Semester ${endSem}</option>`;
+                semesterSelect.disabled = false;
+            } else {
+                semesterSelect.disabled = true;
+            }
+            updateButtons();
+        });
+
+        // 2. Semester Change -> Populate Subjects
+        semesterSelect.addEventListener('change', () => {
+            subjectSelect.innerHTML = '<option value="">-- Select Subject --</option>';
+            
+            const year = yearSelect.value;
+            const sem = semesterSelect.value;
+            
+            if (year && sem && academicData.subjects[year] && academicData.subjects[year][sem]) {
+                const subjects = Object.keys(academicData.subjects[year][sem]);
+                subjects.forEach(sub => {
+                    subjectSelect.innerHTML += `<option value="${sub}">${sub}</option>`;
+                });
+                subjectSelect.disabled = false;
+            } else {
+                subjectSelect.disabled = true;
+            }
+            updateButtons();
+        });
+
+        // 3. Subject Change -> Enable Buttons
+        subjectSelect.addEventListener('change', updateButtons);
+
+        function updateButtons() {
+            const disabled = !subjectSelect.value;
+            btnQuestions.disabled = disabled;
+            btnTheory.disabled = disabled;
+            btnPaper.disabled = disabled;
+        }
+
+        // 4. Generate Questions
+        btnQuestions.addEventListener('click', () => {
+            clearResults();
+            const data = getCurrentSubjectData();
+            if (!data) return;
+
+            setTimeout(() => {
+                let html = '<ul class="list-disc pl-5 space-y-3">';
+                data.questions.forEach(q => {
+                    html += `<li class="pl-2"><span class="font-semibold text-red-600">[High Probability]</span> ${q}</li>`;
+                });
+                html += '</ul>';
+                displayContent(`Master Expected Questions: ${subjectSelect.value}`, html);
+            }, 500); // Simulate processing delay
+        });
+
+        // 5. Generate Theory
+        btnTheory.addEventListener('click', () => {
+            clearResults();
+            const data = getCurrentSubjectData();
+            if (!data) return;
+
+            setTimeout(() => {
+                let html = '<div class="grid gap-4">';
+                data.concepts.forEach(c => {
+                    html += `
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                            <h4 class="font-bold text-blue-800">${c.title}</h4>
+                            <p class="text-sm mt-1">${c.desc}</p>
+                        </div>`;
+                });
+                html += '</div>';
+                displayContent(`Key Theory Concepts: ${subjectSelect.value}`, html);
+            }, 500);
+        });
+
+        // 6. Generate Mock Paper
+        btnPaper.addEventListener('click', () => {
+            clearResults();
+            const data = getCurrentSubjectData();
+            const subject = subjectSelect.value;
+            if (!data) return;
+
+            setTimeout(() => {
+                const date = new Date().toLocaleDateString();
+                let html = `
+                    <div class="flex justify-end mb-4">
+                        <button onclick="window.print()" class="bg-slate-700 hover:bg-slate-800 text-white text-sm px-4 py-2 rounded flex items-center gap-2 print:hidden">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                            Print Paper
+                        </button>
+                    </div>
+                    <div id="printArea" class="border-2 border-slate-800 p-8 font-serif bg-white text-black">
+                        <div class="text-center border-b-2 border-slate-800 pb-4 mb-6">
+                            <h2 class="text-2xl font-bold uppercase">Vishwanatan College of Engineering</h2>
+                            <p class="text-sm mt-1">End Semester Examination - Practice Paper</p>
+                            <div class="flex justify-between mt-4 text-sm font-bold">
+                                <span>Subject: ${subject}</span>
+                                <span>Marks: 60</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span>Date: ${date}</span>
+                                <span>Time: 2.5 Hours</span>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Q1. Attempt any THREE (3x5=15)</h4>
+                                <ol class="list-decimal pl-5 space-y-1">
+                                    <li>${data.questions[0] || 'Define the core concepts.'}</li>
+                                    <li>${data.questions[1] || 'Explain with a neat diagram.'}</li>
+                                    <li>${data.questions[2] || 'Differentiate between the key terms.'}</li>
+                                    <li>Write short notes on ${data.concepts[0]?.title || 'Topic A'}.</li>
+                                </ol>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Q2. Attempt any TWO (2x10=20)</h4>
+                                <ol class="list-decimal pl-5 space-y-1">
+                                    <li>${data.questions[3] || 'Explain in detail with derivation.'}</li>
+                                    <li>${data.questions[4] || 'Design a system for the given requirements.'}</li>
+                                    <li>Compare and contrast the methodologies discussed in Unit 3.</li>
+                                </ol>
+                            </div>
+
+                             <div>
+                                <h4 class="font-bold text-lg mb-2">Q3. Solve the following (1x15=15)</h4>
+                                <ol class="list-decimal pl-5 space-y-1">
+                                    <li>Case Study: Analyze the given problem statement and propose a solution using ${subject} principles.</li>
+                                </ol>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 text-center text-sm italic">
+                            *** All the Best ***
+                        </div>
+                    </div>
+                `;
+                displayContent(`Mock Paper: ${subject}`, html);
+            }, 800);
+        });
+
+        // 7. Chat Query Logic (Simple Keyword Search)
+        btnQuery.addEventListener('click', handleQuery);
+        queryInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') handleQuery();
+        });
+
+        function handleQuery() {
+            const query = queryInput.value.toLowerCase().trim();
+            if (!query) return;
+
+            clearResults();
+            setTimeout(() => {
+                // Search across all subjects in data
+                let results = [];
+                
+                // Simple search logic
+                for (const year in academicData.subjects) {
+                    for (const sem in academicData.subjects[year]) {
+                        for (const subName in academicData.subjects[year][sem]) {
+                            const subData = academicData.subjects[year][sem][subName];
+                            
+                            // Check concepts
+                            subData.concepts.forEach(c => {
+                                if (c.title.toLowerCase().includes(query) || c.desc.toLowerCase().includes(query) || query.includes(c.title.toLowerCase())) {
+                                    results.push({ type: 'Concept', subject: subName, text: `<strong>${c.title}:</strong> ${c.desc}` });
+                                }
+                            });
+
+                            // Check questions
+                            subData.questions.forEach(q => {
+                                if (q.toLowerCase().includes(query)) {
+                                    results.push({ type: 'Question', subject: subName, text: q });
+                                }
+                            });
+                        }
+                    }
+                }
+
+                if (results.length > 0) {
+                    let html = `<p class="mb-4">Found <strong>${results.length}</strong> matches for "<em>${queryInput.value}</em>":</p>`;
+                    results.forEach(r => {
+                        html += `
+                            <div class="mb-3 p-3 bg-slate-50 border border-slate-200 rounded">
+                                <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">${r.subject} - ${r.type}</span>
+                                <p class="mt-1 text-slate-800">${r.text}</p>
+                            </div>
+                        `;
+                    });
+                    displayContent('Search Results', html);
+                } else {
+                    // Fallback "AI" response
+                    displayContent('AI Response', `
+                        <div class="p-4 bg-yellow-50 text-yellow-800 rounded-lg">
+                            <p><strong>Query:</strong> ${queryInput.value}</p>
+                            <p class="mt-2">I couldn't find a direct match in the current syllabus database. However, here is a general academic approach to this topic:</p>
+                            <ul class="list-disc pl-5 mt-2 space-y-1">
+                                <li>Check the standard definition in your reference textbooks.</li>
+                                <li>Look for this term in the index of "Standard Reference Book Name".</li>
+                                <li>If this is a recent trend, consult IEEE papers or official documentation.</li>
+                            </ul>
+                            <p class="mt-2 text-sm italic">Note: As an exam-focused assistant, I prioritize high-frequency questions from the official syllabus.</p>
+                        </div>
+                    `);
+                }
+            }, 600);
+        }
+
+    </script>
+</body>
+</html>

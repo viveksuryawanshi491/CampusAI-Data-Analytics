@@ -1,0 +1,435 @@
+search_id,student_id,subject_id,subject_name,feature_name,search_query,normalized_query,results_count,has_results,searched_at,search_date,data_origin
+SRC-00001,STU-0070,53,Engineering Mathematics IV,PYQ Explorer,Thevenin Theorem,thevenin theorem,1,1,2026-11-18 16:14:00,2026-11-18,synthetic_simulation
+SRC-00002,STU-0070,55,Computer Networks,Smart Notes,Deadlock,deadlock,2,1,2026-09-22 08:34:00,2026-09-22,synthetic_simulation
+SRC-00003,STU-0092,6,Engineering Mathematics II,Smart Notes,TCP vs UDP,tcp vs udp,2,1,2026-10-08 13:11:00,2026-10-08,synthetic_simulation
+SRC-00004,STU-0104,167,Engineering Drawing,Smart Notes,Deadlock,deadlock,7,1,2026-10-30 13:56:00,2026-10-30,synthetic_simulation
+SRC-00005,STU-0111,11,Environmental Studies,PYQ Explorer,Backpropagation,backpropagation,11,1,2026-11-05 20:25:00,2026-11-05,synthetic_simulation
+SRC-00006,STU-0016,3,Engineering Mechanics,PYQ Explorer,Virtual Memory,virtual memory,1,1,2026-10-16 11:11:00,2026-10-16,synthetic_simulation
+SRC-00007,STU-0053,9,Engineering Drawing,PYQ Explorer,DFA vs NFA,dfa vs nfa,1,1,2026-11-28 21:14:00,2026-11-28,synthetic_simulation
+SRC-00008,STU-0035,8,Programming in C,Smart Notes,PID Controller,pid controller,4,1,2026-09-19 20:27:00,2026-09-19,synthetic_simulation
+SRC-00009,STU-0058,62,Information Security,PYQ Explorer,CNN Architecture,cnn architecture,11,1,2026-11-14 12:14:00,2026-11-14,synthetic_simulation
+SRC-00010,STU-0086,75,Electromagnetic Engineering,PYQ Explorer,TCP vs UDP,tcp vs udp,8,1,2026-10-14 21:20:00,2026-10-14,synthetic_simulation
+SRC-00011,STU-0064,117,Machine Design I,Smart Notes,8086 Architecture,8086 architecture,2,1,2026-10-20 16:55:00,2026-10-20,synthetic_simulation
+SRC-00012,STU-0071,111,Engineering Mathematics III,Smart Notes,OSI Model,osi model,4,1,2026-11-14 19:42:00,2026-11-14,synthetic_simulation
+SRC-00013,STU-0096,16,Computer Organization,Smart Notes,8086 Architecture,8086 architecture,2,1,2026-10-26 14:38:00,2026-10-26,synthetic_simulation
+SRC-00014,STU-0119,55,Computer Networks,PYQ Explorer,OSI Model,osi model,8,1,2026-11-13 17:10:00,2026-11-13,synthetic_simulation
+SRC-00015,STU-0008,63,Big Data Analytics,PYQ Explorer,Schrödinger equation,schrödinger equation,9,1,2026-09-04 08:50:00,2026-09-04,synthetic_simulation
+SRC-00016,STU-0019,154,Blockchain / Advanced Elective,Smart Notes,schrödinger equation,schrödinger equation,8,1,2026-10-25 16:18:00,2026-10-25,synthetic_simulation
+SRC-00017,STU-0046,6,Engineering Mathematics II,PYQ Explorer,A* Algorithm,a* algorithm,0,0,2026-09-11 23:41:00,2026-09-11,synthetic_simulation
+SRC-00018,STU-0066,28,Cloud Computing,PYQ Explorer,Rank of Matrix,rank of matrix,3,1,2026-10-13 14:32:00,2026-10-13,synthetic_simulation
+SRC-00019,STU-0013,69,Signals & Systems,PYQ Explorer,PID Controller,pid controller,6,1,2026-11-14 18:47:00,2026-11-14,synthetic_simulation
+SRC-00020,STU-0102,157,Engineering Mathematics I,PYQ Explorer,OSI Model,osi model,11,1,2026-09-21 22:03:00,2026-09-21,synthetic_simulation
+SRC-00021,STU-0054,181,Project Work – I,PYQ Explorer,Rank of Matrix,rank of matrix,8,1,2026-11-08 02:18:00,2026-11-08,synthetic_simulation
+SRC-00022,STU-0120,10,Communication Skills,PYQ Explorer,Virtual Memory,virtual memory,2,1,2026-10-14 00:36:00,2026-10-14,synthetic_simulation
+SRC-00023,STU-0099,82,Engineering Mathematics III,PYQ Explorer,TCP vs UDP,tcp vs udp,2,1,2026-09-20 13:25:00,2026-09-20,synthetic_simulation
+SRC-00024,STU-0057,67,Electronic Devices & Circuits,PYQ Explorer,Bernoulli Equation,bernoulli equation,7,1,2026-12-05 15:18:00,2026-12-05,synthetic_simulation
+SRC-00025,STU-0079,6,Engineering Mathematics II,PYQ Explorer,BERT,bert,4,1,2026-11-30 17:22:00,2026-11-30,synthetic_simulation
+SRC-00026,STU-0049,31,IoT / Blockchain (Elective),PYQ Explorer,Binary Search Tree,binary search tree,5,1,2026-09-14 16:34:00,2026-09-14,synthetic_simulation
+SRC-00027,STU-0059,171,Analysis of Algorithms,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,4,1,2026-09-29 21:28:00,2026-09-29,synthetic_simulation
+SRC-00028,STU-0032,118,Heat Transfer,PYQ Explorer,TCP vs UDP,tcp vs udp,5,1,2026-10-01 10:51:00,2026-10-01,synthetic_simulation
+SRC-00029,STU-0112,68,Digital Electronics,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,2,1,2026-10-05 10:06:00,2026-10-05,synthetic_simulation
+SRC-00030,STU-0046,3,Engineering Mechanics,Smart Notes,Backpropagation,backpropagation,10,1,2026-11-30 16:59:00,2026-11-30,synthetic_simulation
+SRC-00031,STU-0082,102,Engineering Mathematics IV,PYQ Explorer,DFA vs NFA,dfa vs nfa,4,1,2026-09-11 10:19:00,2026-09-11,synthetic_simulation
+SRC-00032,STU-0097,141,Mini Project,PYQ Explorer,DFA vs NFA,dfa vs nfa,10,1,2026-11-28 01:17:00,2026-11-28,synthetic_simulation
+SRC-00033,STU-0060,98,Strength of Materials,Smart Notes,8086 Architecture,8086 architecture,1,1,2026-11-30 22:26:00,2026-11-30,synthetic_simulation
+SRC-00034,STU-0011,51,Object Oriented Programming,Smart Notes,DFA vs NFA,dfa vs nfa,7,1,2026-09-20 21:33:00,2026-09-20,synthetic_simulation
+SRC-00035,STU-0004,59,Artificial Intelligence,Smart Notes,Thevenin Theorem,thevenin theorem,7,1,2026-11-10 19:48:00,2026-11-10,synthetic_simulation
+SRC-00036,STU-0050,158,Engineering Physics I,Smart Notes,Thevenin Theorem,thevenin theorem,5,1,2026-10-21 00:53:00,2026-10-21,synthetic_simulation
+SRC-00037,STU-0045,74,Microcontrollers,PYQ Explorer,CNN Architecture,cnn architecture,4,1,2026-11-13 17:12:00,2026-11-13,synthetic_simulation
+SRC-00038,STU-0038,149,Cryptography & Network Security,PYQ Explorer,BERT,bert,8,1,2026-11-13 22:27:00,2026-11-13,synthetic_simulation
+SRC-00039,STU-0107,134,Engineering Physics II,PYQ Explorer,Backpropagation,backpropagation,1,1,2026-09-25 07:52:00,2026-09-25,synthetic_simulation
+SRC-00040,STU-0020,116,Engineering Mathematics IV,PYQ Explorer,Deadlock,deadlock,1,1,2026-10-16 10:32:00,2026-10-16,synthetic_simulation
+SRC-00041,STU-0018,101,Surveying,PYQ Explorer,QuickSort,quicksort,8,1,2026-09-26 02:51:00,2026-09-26,synthetic_simulation
+SRC-00042,STU-0035,8,Programming in C,PYQ Explorer,Rank of Matrix,rank of matrix,0,0,2026-09-10 08:46:00,2026-09-10,synthetic_simulation
+SRC-00043,STU-0070,52,Database Management Systems,PYQ Explorer,Schrödinger equation,schrödinger equation,10,1,2026-10-09 19:35:00,2026-10-09,synthetic_simulation
+SRC-00044,STU-0031,77,VLSI Design,PYQ Explorer,TCP vs UDP,tcp vs udp,8,1,2026-09-30 18:11:00,2026-09-30,synthetic_simulation
+SRC-00045,STU-0107,19,Engineering Mathematics IV,Smart Notes,QuickSort,quicksort,2,1,2026-10-15 08:37:00,2026-10-15,synthetic_simulation
+SRC-00046,STU-0072,121,CAD/CAM,Smart Notes,BERT,bert,9,1,2026-11-01 08:45:00,2026-11-01,synthetic_simulation
+SRC-00047,STU-0065,48,Data Structures,PYQ Explorer,DFA vs NFA,dfa vs nfa,7,1,2026-11-09 20:34:00,2026-11-09,synthetic_simulation
+SRC-00048,STU-0044,77,VLSI Design,Smart Notes,Thevenin Theorem,thevenin theorem,3,1,2026-11-19 05:10:00,2026-11-19,synthetic_simulation
+SRC-00049,STU-0042,6,Engineering Mathematics II,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,2,1,2026-09-12 16:21:00,2026-09-12,synthetic_simulation
+SRC-00050,STU-0067,51,Object Oriented Programming,PYQ Explorer,OSI Model,osi model,5,1,2026-11-17 17:18:00,2026-11-17,synthetic_simulation
+SRC-00051,STU-0065,55,Computer Networks,PYQ Explorer,QuickSort,quicksort,5,1,2026-09-11 09:05:00,2026-09-11,synthetic_simulation
+SRC-00052,STU-0025,124,Power Engineering,Smart Notes,Backpropagation,backpropagation,5,1,2026-11-21 16:34:00,2026-11-21,synthetic_simulation
+SRC-00053,STU-0024,18,Microprocessor,Smart Notes,Thevenin Theorem,thevenin theorem,10,1,2026-11-04 20:08:00,2026-11-04,synthetic_simulation
+SRC-00054,STU-0005,3,Engineering Mechanics,Smart Notes,Linear Regression,linear regression,7,1,2026-10-25 16:33:00,2026-10-25,synthetic_simulation
+SRC-00055,STU-0017,12,Engineering Mathematics III,Smart Notes,QuickSort,quicksort,10,1,2026-11-09 00:25:00,2026-11-09,synthetic_simulation
+SRC-00056,STU-0045,69,Signals & Systems,Smart Notes,QuickSort,quicksort,5,1,2026-09-11 18:59:00,2026-09-11,synthetic_simulation
+SRC-00057,STU-0043,138,Communication Skills,PYQ Explorer,DFA vs NFA,dfa vs nfa,8,1,2026-11-24 22:25:00,2026-11-24,synthetic_simulation
+SRC-00058,STU-0010,110,Earthquake Engineering (Elective),PYQ Explorer,QuickSort,quicksort,10,1,2026-10-13 18:00:00,2026-10-13,synthetic_simulation
+SRC-00059,STU-0109,134,Engineering Physics II,PYQ Explorer,Virtual Memory,virtual memory,11,1,2026-10-08 20:17:00,2026-10-08,synthetic_simulation
+SRC-00060,STU-0120,5,Engineering Chemistry,Smart Notes,DFA vs NFA,dfa vs nfa,5,1,2026-11-15 11:26:00,2026-11-15,synthetic_simulation
+SRC-00061,STU-0114,24,Theory of Computer Science,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,2,1,2026-09-21 12:52:00,2026-09-21,synthetic_simulation
+SRC-00062,STU-0042,4,Basic Electrical Engineering,PYQ Explorer,Thevenin Theorem,thevenin theorem,4,1,2026-09-07 08:44:00,2026-09-07,synthetic_simulation
+SRC-00063,STU-0073,91,Power Electronics,Smart Notes,normalization 1nf 2nf 3nf,normalization 1nf 2nf 3nf,7,1,2026-09-05 18:37:00,2026-09-05,synthetic_simulation
+SRC-00064,STU-0090,6,Engineering Mathematics II,Smart Notes,A* Algorithm,a* algorithm,1,1,2026-11-12 15:22:00,2026-11-12,synthetic_simulation
+SRC-00065,STU-0093,5,Engineering Chemistry,PYQ Explorer,Thevenin Theorem,thevenin theorem,5,1,2026-09-14 22:19:00,2026-09-14,synthetic_simulation
+SRC-00066,STU-0102,178,MLOps / AI Deployment,Smart Notes,Rank of Matrix,rank of matrix,2,1,2026-11-08 22:31:00,2026-11-08,synthetic_simulation
+SRC-00067,STU-0085,47,Engineering Mathematics III,Smart Notes,CNN Architecture,cnn architecture,9,1,2026-09-27 12:17:00,2026-09-27,synthetic_simulation
+SRC-00068,STU-0080,2,Engineering Physics,Smart Notes,QuickSort,quicksort,10,1,2026-09-15 22:34:00,2026-09-15,synthetic_simulation
+SRC-00069,STU-0027,48,Data Structures,PYQ Explorer,pid controller,pid controller,0,0,2026-10-16 23:28:00,2026-10-16,synthetic_simulation
+SRC-00070,STU-0029,92,Power Systems II,Smart Notes,A* Algorithm,a* algorithm,6,1,2026-11-09 09:20:00,2026-11-09,synthetic_simulation
+SRC-00071,STU-0032,115,Manufacturing Processes,PYQ Explorer,8086 Architecture,8086 architecture,10,1,2026-11-18 06:27:00,2026-11-18,synthetic_simulation
+SRC-00072,STU-0109,24,Theory of Computer Science,PYQ Explorer,Rank of Matrix,rank of matrix,9,1,2026-09-07 12:23:00,2026-09-07,synthetic_simulation
+SRC-00073,STU-0015,78,Embedded Systems,PYQ Explorer,8086 Architecture,8086 architecture,7,1,2026-11-14 18:23:00,2026-11-14,synthetic_simulation
+SRC-00074,STU-0088,82,Engineering Mathematics III,PYQ Explorer,Backpropagation,backpropagation,3,1,2026-11-04 07:10:00,2026-11-04,synthetic_simulation
+SRC-00075,STU-0083,31,IoT / Blockchain (Elective),Smart Notes,BERT,bert,6,1,2026-11-09 00:34:00,2026-11-09,synthetic_simulation
+SRC-00076,STU-0109,28,Cloud Computing,Smart Notes,Deadlock,deadlock,1,1,2026-09-13 21:40:00,2026-09-13,synthetic_simulation
+SRC-00077,STU-0074,152,Project Work – I,PYQ Explorer,Linear Regression,linear regression,1,1,2026-11-05 15:03:00,2026-11-05,synthetic_simulation
+SRC-00078,STU-0002,26,Machine Learning,PYQ Explorer,PID Controller,pid controller,6,1,2026-09-04 15:30:00,2026-09-04,synthetic_simulation
+SRC-00079,STU-0085,62,Information Security,PYQ Explorer,Bernoulli Equation,bernoulli equation,1,1,2026-09-05 14:56:00,2026-09-05,synthetic_simulation
+SRC-00080,STU-0074,14,Data Structures,PYQ Explorer,Deadlock,deadlock,0,0,2026-11-26 09:54:00,2026-11-26,synthetic_simulation
+SRC-00081,STU-0106,177,Software Engineering,PYQ Explorer,CNN Architecture,cnn architecture,7,1,2026-11-18 00:26:00,2026-11-18,synthetic_simulation
+SRC-00082,STU-0090,5,Engineering Chemistry,Smart Notes,8086 Architecture,8086 architecture,8,1,2026-09-05 07:17:00,2026-09-05,synthetic_simulation
+SRC-00083,STU-0088,95,Smart Grid (Elective),PYQ Explorer,Backpropagation,backpropagation,6,1,2026-10-21 12:17:00,2026-10-21,synthetic_simulation
+SRC-00084,STU-0019,20,Database Management Systems,PYQ Explorer,8086 Architecture,8086 architecture,9,1,2026-09-13 16:45:00,2026-09-13,synthetic_simulation
+SRC-00085,STU-0067,63,Big Data Analytics,Smart Notes,TCP vs UDP,tcp vs udp,11,1,2026-11-24 08:29:00,2026-11-24,synthetic_simulation
+SRC-00086,STU-0031,71,Analog Communication,PYQ Explorer,OSI Model,osi model,8,1,2026-09-15 10:17:00,2026-09-15,synthetic_simulation
+SRC-00087,STU-0067,63,Big Data Analytics,Smart Notes,BERT,bert,4,1,2026-09-24 08:20:00,2026-09-24,synthetic_simulation
+SRC-00088,STU-0026,184,Project Work – II,PYQ Explorer,bert,bert,0,0,2026-09-16 08:21:00,2026-09-16,synthetic_simulation
+SRC-00089,STU-0091,11,Environmental Studies,PYQ Explorer,Rank of Matrix,rank of matrix,4,1,2026-09-23 15:18:00,2026-09-23,synthetic_simulation
+SRC-00090,STU-0057,73,Control Systems,Smart Notes,CNN Architecture,cnn architecture,7,1,2026-11-02 09:30:00,2026-11-02,synthetic_simulation
+SRC-00091,STU-0105,101,Surveying,PYQ Explorer,8086 Architecture,8086 architecture,10,1,2026-09-27 11:09:00,2026-09-27,synthetic_simulation
+SRC-00092,STU-0083,152,Project Work – I,PYQ Explorer,DFA vs NFA,dfa vs nfa,9,1,2026-10-01 15:12:00,2026-10-01,synthetic_simulation
+SRC-00093,STU-0053,7,Basic Electronics Engineering,Smart Notes,Bernoulli Equation,bernoulli equation,10,1,2026-11-18 12:23:00,2026-11-18,synthetic_simulation
+SRC-00094,STU-0118,133,Engineering Mathematics II,Smart Notes,Linear Regression,linear regression,5,1,2026-10-07 07:50:00,2026-10-07,synthetic_simulation
+SRC-00095,STU-0042,2,Engineering Physics,Smart Notes,CNN Architecture,cnn architecture,0,0,2026-10-23 11:57:00,2026-10-23,synthetic_simulation
+SRC-00096,STU-0023,14,Data Structures,PYQ Explorer,Backpropagation,backpropagation,6,1,2026-11-01 09:01:00,2026-11-01,synthetic_simulation
+SRC-00097,STU-0061,49,Digital Logic,PYQ Explorer,CNN Architecture,cnn architecture,0,0,2026-10-23 17:39:00,2026-10-23,synthetic_simulation
+SRC-00098,STU-0083,143,Computer Organization & Architecture,PYQ Explorer,Bernoulli Equation,bernoulli equation,7,1,2026-09-28 16:07:00,2026-09-28,synthetic_simulation
+SRC-00099,STU-0036,119,Dynamics of Machinery,PYQ Explorer,TCP vs UDP,tcp vs udp,8,1,2026-11-05 14:53:00,2026-11-05,synthetic_simulation
+SRC-00100,STU-0113,40,Database Management Systems,Smart Notes,DFA vs NFA,dfa vs nfa,2,1,2026-12-05 08:23:00,2026-12-05,synthetic_simulation
+SRC-00101,STU-0039,43,Natural Language Processing,PYQ Explorer,Virtual Memory,virtual memory,10,1,2026-11-12 18:39:00,2026-11-12,synthetic_simulation
+SRC-00102,STU-0106,184,Project Work – II,PYQ Explorer,Backpropagation,backpropagation,0,0,2026-09-24 21:31:00,2026-09-24,synthetic_simulation
+SRC-00103,STU-0059,43,Natural Language Processing,PYQ Explorer,Deadlock,deadlock,3,1,2026-09-03 12:22:00,2026-09-03,synthetic_simulation
+SRC-00104,STU-0111,7,Basic Electronics Engineering,Smart Notes,DFA vs NFA,dfa vs nfa,9,1,2026-10-16 09:46:00,2026-10-16,synthetic_simulation
+SRC-00105,STU-0033,144,Theoretical Computer Science,Smart Notes,Deadlock,deadlock,6,1,2026-10-28 10:55:00,2026-10-28,synthetic_simulation
+SRC-00106,STU-0080,8,Programming in C,PYQ Explorer,CNN Architecture,cnn architecture,6,1,2026-11-03 20:26:00,2026-11-03,synthetic_simulation
+SRC-00107,STU-0062,47,Engineering Mathematics III,PYQ Explorer,Rank of Matrix,rank of matrix,6,1,2026-11-21 04:46:00,2026-11-21,synthetic_simulation
+SRC-00108,STU-0043,131,Engineering Mechanics,Smart Notes,Transformer EMF,transformer emf,8,1,2026-11-30 23:30:00,2026-11-30,synthetic_simulation
+SRC-00109,STU-0050,171,Analysis of Algorithms,Smart Notes,8086 Architecture,8086 architecture,9,1,2026-09-06 22:04:00,2026-09-06,synthetic_simulation
+SRC-00110,STU-0098,9,Engineering Drawing,PYQ Explorer,A* Algorithm,a* algorithm,7,1,2026-10-20 18:33:00,2026-10-20,synthetic_simulation
+SRC-00111,STU-0050,157,Engineering Mathematics I,PYQ Explorer,Bernoulli Equation,bernoulli equation,0,0,2026-11-24 19:19:00,2026-11-24,synthetic_simulation
+SRC-00112,STU-0091,10,Communication Skills,Smart Notes,Bernoulli Equation,bernoulli equation,5,1,2026-10-07 01:10:00,2026-10-07,synthetic_simulation
+SRC-00113,STU-0110,145,Microprocessors,PYQ Explorer,PID Controller,pid controller,5,1,2026-11-07 17:26:00,2026-11-07,synthetic_simulation
+SRC-00114,STU-0112,77,VLSI Design,PYQ Explorer,A* Algorithm,a* algorithm,2,1,2026-11-10 22:19:00,2026-11-10,synthetic_simulation
+SRC-00115,STU-0012,6,Engineering Mathematics II,PYQ Explorer,PID Controller,pid controller,3,1,2026-10-06 23:37:00,2026-10-06,synthetic_simulation
+SRC-00116,STU-0111,10,Communication Skills,PYQ Explorer,Thevenin Theorem,thevenin theorem,9,1,2026-10-04 08:08:00,2026-10-04,synthetic_simulation
+SRC-00117,STU-0034,100,Geotechnical Engineering I,PYQ Explorer,BERT,bert,8,1,2026-10-05 20:19:00,2026-10-05,synthetic_simulation
+SRC-00118,STU-0075,131,Engineering Mechanics,PYQ Explorer,OSI Model,osi model,1,1,2026-10-02 19:05:00,2026-10-02,synthetic_simulation
+SRC-00119,STU-0067,56,Software Engineering,PYQ Explorer,Binary Search Tree,binary search tree,8,1,2026-11-12 20:13:00,2026-11-12,synthetic_simulation
+SRC-00120,STU-0091,9,Engineering Drawing,PYQ Explorer,QuickSort,quicksort,7,1,2026-11-17 20:27:00,2026-11-17,synthetic_simulation
+SRC-00121,STU-0114,151,Deep Learning (Elective),PYQ Explorer,TCP vs UDP,tcp vs udp,4,1,2026-11-28 15:12:00,2026-11-28,synthetic_simulation
+SRC-00122,STU-0050,179,Internet of Things (IoT),PYQ Explorer,DFA vs NFA,dfa vs nfa,2,1,2026-10-15 10:51:00,2026-10-15,synthetic_simulation
+SRC-00123,STU-0021,166,Programming in C / Python,Smart Notes,8086 Architecture,8086 architecture,1,1,2026-09-10 12:28:00,2026-09-10,synthetic_simulation
+SRC-00124,STU-0034,109,Water Resources Engineering,Smart Notes,Backpropagation,backpropagation,7,1,2026-10-17 16:50:00,2026-10-17,synthetic_simulation
+SRC-00125,STU-0117,164,Engineering Physics II,PYQ Explorer,Linear Regression,linear regression,1,1,2026-09-12 19:30:00,2026-09-12,synthetic_simulation
+SRC-00126,STU-0119,62,Information Security,Smart Notes,Linear Regression,linear regression,9,1,2026-10-28 13:22:00,2026-10-28,synthetic_simulation
+SRC-00127,STU-0105,108,Construction Planning & Management,PYQ Explorer,Backpropagation,backpropagation,6,1,2026-11-13 09:04:00,2026-11-13,synthetic_simulation
+SRC-00128,STU-0020,122,Machine Design II,PYQ Explorer,Bernoulli Equation,bernoulli equation,11,1,2026-09-13 21:40:00,2026-09-13,synthetic_simulation
+SRC-00129,STU-0100,60,Machine Learning,PYQ Explorer,8086 Architecture,8086 architecture,10,1,2026-10-01 21:04:00,2026-10-01,synthetic_simulation
+SRC-00130,STU-0019,15,Digital Logic & Computer Architecture,Smart Notes,OSI Model,osi model,2,1,2026-09-24 18:43:00,2026-09-24,synthetic_simulation
+SRC-00131,STU-0099,89,Power Systems I,Smart Notes,TCP vs UDP,tcp vs udp,11,1,2026-10-06 18:38:00,2026-10-06,synthetic_simulation
+SRC-00132,STU-0102,45,Cloud Computing,PYQ Explorer,dfa vs nfa,dfa vs nfa,5,1,2026-09-25 03:37:00,2026-09-25,synthetic_simulation
+SRC-00133,STU-0065,47,Engineering Mathematics III,PYQ Explorer,Bernoulli Equation,bernoulli equation,8,1,2026-11-16 15:16:00,2026-11-16,synthetic_simulation
+SRC-00134,STU-0116,139,Digital Logic Design,PYQ Explorer,rank of matrix,rank of matrix,5,1,2026-10-31 18:15:00,2026-10-31,synthetic_simulation
+SRC-00135,STU-0098,6,Engineering Mathematics II,Smart Notes,Backpropagation,backpropagation,7,1,2026-11-14 13:39:00,2026-11-14,synthetic_simulation
+SRC-00136,STU-0002,20,Database Management Systems,Smart Notes,A* Algorithm,a* algorithm,6,1,2026-10-23 21:36:00,2026-10-23,synthetic_simulation
+SRC-00137,STU-0106,163,Engineering Mathematics II,PYQ Explorer,Bernoulli Equation,bernoulli equation,4,1,2026-10-10 12:57:00,2026-10-10,synthetic_simulation
+SRC-00138,STU-0009,42,Deep Learning,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,0,0,2026-10-26 06:56:00,2026-10-26,synthetic_simulation
+SRC-00139,STU-0101,82,Engineering Mathematics III,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,9,1,2026-11-30 06:36:00,2026-11-30,synthetic_simulation
+SRC-00140,STU-0036,115,Manufacturing Processes,PYQ Explorer,Deadlock,deadlock,9,1,2026-09-25 22:39:00,2026-09-25,synthetic_simulation
+SRC-00141,STU-0007,89,Power Systems I,Smart Notes,quicksort,quicksort,1,1,2026-10-25 09:17:00,2026-10-25,synthetic_simulation
+SRC-00142,STU-0102,167,Engineering Drawing,Smart Notes,Rank of Matrix,rank of matrix,5,1,2026-10-31 10:35:00,2026-10-31,synthetic_simulation
+SRC-00143,STU-0077,20,Database Management Systems,PYQ Explorer,Schrödinger equation,schrödinger equation,5,1,2026-09-26 22:56:00,2026-09-26,synthetic_simulation
+SRC-00144,STU-0078,182,AI Ethics & Governance,Smart Notes,OSI Model,osi model,8,1,2026-10-29 19:09:00,2026-10-29,synthetic_simulation
+SRC-00145,STU-0090,7,Basic Electronics Engineering,Smart Notes,PID Controller,pid controller,3,1,2026-09-25 15:04:00,2026-09-25,synthetic_simulation
+SRC-00146,STU-0083,130,Basic Electrical Engineering,PYQ Explorer,QuickSort,quicksort,7,1,2026-11-24 12:29:00,2026-11-24,synthetic_simulation
+SRC-00147,STU-0031,69,Signals & Systems,Smart Notes,BERT,bert,1,1,2026-11-08 21:21:00,2026-11-08,synthetic_simulation
+SRC-00148,STU-0054,38,Artificial Intelligence,Smart Notes,QuickSort,quicksort,5,1,2026-11-07 20:40:00,2026-11-07,synthetic_simulation
+SRC-00149,STU-0032,116,Engineering Mathematics IV,PYQ Explorer,Linear Regression,linear regression,6,1,2026-11-03 15:26:00,2026-11-03,synthetic_simulation
+SRC-00150,STU-0111,9,Engineering Drawing,PYQ Explorer,Thevenin Theorem,thevenin theorem,2,1,2026-11-30 04:40:00,2026-11-30,synthetic_simulation
+SRC-00151,STU-0043,14,Data Structures,PYQ Explorer,A* Algorithm,a* algorithm,5,1,2026-10-04 23:11:00,2026-10-04,synthetic_simulation
+SRC-00152,STU-0053,10,Communication Skills,PYQ Explorer,Schrödinger equation,schrödinger equation,11,1,2026-11-24 10:07:00,2026-11-24,synthetic_simulation
+SRC-00153,STU-0120,5,Engineering Chemistry,Smart Notes,CNN Architecture,cnn architecture,10,1,2026-10-24 07:01:00,2026-10-24,synthetic_simulation
+SRC-00154,STU-0066,18,Microprocessor,PYQ Explorer,Rank of Matrix,rank of matrix,2,1,2026-11-08 10:25:00,2026-11-08,synthetic_simulation
+SRC-00155,STU-0053,8,Programming in C,Smart Notes,OSI Model,osi model,11,1,2026-10-27 21:39:00,2026-10-27,synthetic_simulation
+SRC-00156,STU-0043,139,Digital Logic Design,Smart Notes,Bernoulli Equation,bernoulli equation,5,1,2026-10-14 05:11:00,2026-10-14,synthetic_simulation
+SRC-00157,STU-0015,74,Microcontrollers,PYQ Explorer,8086 Architecture,8086 architecture,6,1,2026-09-30 23:37:00,2026-09-30,synthetic_simulation
+SRC-00158,STU-0076,73,Control Systems,Smart Notes,A* Algorithm,a* algorithm,0,0,2026-11-20 13:23:00,2026-11-20,synthetic_simulation
+SRC-00159,STU-0092,1,Engineering Mathematics I,PYQ Explorer,Rank of Matrix,rank of matrix,0,0,2026-09-11 18:05:00,2026-09-11,synthetic_simulation
+SRC-00160,STU-0092,2,Engineering Physics,PYQ Explorer,Rank of Matrix,rank of matrix,0,0,2026-10-04 07:43:00,2026-10-04,synthetic_simulation
+SRC-00161,STU-0095,66,Network Theory,PYQ Explorer,PID Controller,pid controller,3,1,2026-10-11 09:23:00,2026-10-11,synthetic_simulation
+SRC-00162,STU-0017,147,System Programming & Compiler Construction,PYQ Explorer,Schrödinger equation,schrödinger equation,6,1,2026-10-28 07:12:00,2026-10-28,synthetic_simulation
+SRC-00163,STU-0035,6,Engineering Mathematics II,PYQ Explorer,bert,bert,5,1,2026-11-02 17:31:00,2026-11-02,synthetic_simulation
+SRC-00164,STU-0053,5,Engineering Chemistry,PYQ Explorer,Deadlock,deadlock,8,1,2026-10-25 17:51:00,2026-10-25,synthetic_simulation
+SRC-00165,STU-0069,1,Engineering Mathematics I,PYQ Explorer,Rank of Matrix,rank of matrix,10,1,2026-09-26 21:15:00,2026-09-26,synthetic_simulation
+SRC-00166,STU-0072,112,Strength of Materials,Smart Notes,CNN Architecture,cnn architecture,5,1,2026-10-28 10:39:00,2026-10-28,synthetic_simulation
+SRC-00167,STU-0015,73,Control Systems,PYQ Explorer,Schrödinger equation,schrödinger equation,2,1,2026-11-17 21:44:00,2026-11-17,synthetic_simulation
+SRC-00168,STU-0118,154,Blockchain / Advanced Elective,Smart Notes,Linear Regression,linear regression,0,0,2026-10-02 16:29:00,2026-10-02,synthetic_simulation
+SRC-00169,STU-0016,4,Basic Electrical Engineering,PYQ Explorer,TCP vs UDP,tcp vs udp,4,1,2026-11-30 14:35:00,2026-11-30,synthetic_simulation
+SRC-00170,STU-0082,98,Strength of Materials,PYQ Explorer,PID Controller,pid controller,7,1,2026-11-20 10:20:00,2026-11-20,synthetic_simulation
+SRC-00171,STU-0019,31,IoT / Blockchain (Elective),PYQ Explorer,BERT,bert,5,1,2026-12-02 17:42:00,2026-12-02,synthetic_simulation
+SRC-00172,STU-0083,29,Information & Network Security,Smart Notes,DFA vs NFA,dfa vs nfa,5,1,2026-11-02 22:00:00,2026-11-02,synthetic_simulation
+SRC-00173,STU-0053,4,Basic Electrical Engineering,Smart Notes,8086 Architecture,8086 architecture,3,1,2026-11-04 07:59:00,2026-11-04,synthetic_simulation
+SRC-00174,STU-0078,184,Project Work – II,PYQ Explorer,PID Controller,pid controller,3,1,2026-10-14 15:15:00,2026-10-14,synthetic_simulation
+SRC-00175,STU-0083,26,Machine Learning,PYQ Explorer,Bernoulli Equation,bernoulli equation,2,1,2026-09-17 07:31:00,2026-09-17,synthetic_simulation
+SRC-00176,STU-0109,18,Microprocessor,Smart Notes,Backpropagation,backpropagation,4,1,2026-10-04 15:31:00,2026-10-04,synthetic_simulation
+SRC-00177,STU-0105,99,Structural Analysis I,PYQ Explorer,QuickSort,quicksort,3,1,2026-10-18 22:23:00,2026-10-18,synthetic_simulation
+SRC-00178,STU-0032,126,Automobile Engineering (Elective),Smart Notes,Binary Search Tree,binary search tree,6,1,2026-11-02 23:19:00,2026-11-02,synthetic_simulation
+SRC-00179,STU-0086,81,IoT (Elective),Smart Notes,Binary Search Tree,binary search tree,0,0,2026-09-11 22:13:00,2026-09-11,synthetic_simulation
+SRC-00180,STU-0048,85,Measurements & Instrumentation,PYQ Explorer,Transformer EMF,transformer emf,8,1,2026-09-17 01:11:00,2026-09-17,synthetic_simulation
+SRC-00181,STU-0005,6,Engineering Mathematics II,PYQ Explorer,Virtual Memory,virtual memory,9,1,2026-09-19 10:34:00,2026-09-19,synthetic_simulation
+SRC-00182,STU-0003,4,Basic Electrical Engineering,PYQ Explorer,transformer emf,transformer emf,11,1,2026-11-22 21:52:00,2026-11-22,synthetic_simulation
+SRC-00183,STU-0046,4,Basic Electrical Engineering,Smart Notes,Rank of Matrix,rank of matrix,8,1,2026-10-31 20:54:00,2026-10-31,synthetic_simulation
+SRC-00184,STU-0069,2,Engineering Physics,PYQ Explorer,Bernoulli Equation,bernoulli equation,9,1,2026-11-15 20:53:00,2026-11-15,synthetic_simulation
+SRC-00185,STU-0096,141,Mini Project,Smart Notes,CNN Architecture,cnn architecture,7,1,2026-09-13 11:55:00,2026-09-13,synthetic_simulation
+SRC-00186,STU-0065,55,Computer Networks,PYQ Explorer,Linear Regression,linear regression,4,1,2026-09-20 21:54:00,2026-09-20,synthetic_simulation
+SRC-00187,STU-0106,164,Engineering Physics II,PYQ Explorer,Binary Search Tree,binary search tree,3,1,2026-11-23 09:31:00,2026-11-23,synthetic_simulation
+SRC-00188,STU-0072,125,Industrial Engineering,PYQ Explorer,Virtual Memory,virtual memory,9,1,2026-09-06 17:42:00,2026-09-06,synthetic_simulation
+SRC-00189,STU-0011,60,Machine Learning,Smart Notes,Thevenin Theorem,thevenin theorem,10,1,2026-09-03 09:50:00,2026-09-03,synthetic_simulation
+SRC-00190,STU-0107,140,Computer Graphics,Smart Notes,Backpropagation,backpropagation,0,0,2026-11-22 17:48:00,2026-11-22,synthetic_simulation
+SRC-00191,STU-0073,93,Switchgear & Protection,PYQ Explorer,BERT,bert,1,1,2026-11-30 22:50:00,2026-11-30,synthetic_simulation
+SRC-00192,STU-0071,112,Strength of Materials,PYQ Explorer,Thevenin Theorem,thevenin theorem,3,1,2026-10-27 20:14:00,2026-10-27,synthetic_simulation
+SRC-00193,STU-0013,72,Digital Communication,PYQ Explorer,Binary Search Tree,binary search tree,1,1,2026-10-18 14:53:00,2026-10-18,synthetic_simulation
+SRC-00194,STU-0053,11,Environmental Studies,PYQ Explorer,QuickSort,quicksort,4,1,2026-09-14 14:51:00,2026-09-14,synthetic_simulation
+SRC-00195,STU-0054,37,Engineering Mathematics IV,PYQ Explorer,CNN Architecture,cnn architecture,6,1,2026-11-17 23:14:00,2026-11-17,synthetic_simulation
+SRC-00196,STU-0013,79,Microwave Engineering,PYQ Explorer,Binary Search Tree,binary search tree,2,1,2026-09-03 06:51:00,2026-09-03,synthetic_simulation
+SRC-00197,STU-0023,149,Cryptography & Network Security,PYQ Explorer,OSI Model,osi model,4,1,2026-10-11 17:04:00,2026-10-11,synthetic_simulation
+SRC-00198,STU-0098,2,Engineering Physics,PYQ Explorer,Rank of Matrix,rank of matrix,2,1,2026-10-11 19:08:00,2026-10-11,synthetic_simulation
+SRC-00199,STU-0045,78,Embedded Systems,Smart Notes,TCP vs UDP,tcp vs udp,10,1,2026-09-08 14:35:00,2026-09-08,synthetic_simulation
+SRC-00200,STU-0117,40,Database Management Systems,PYQ Explorer,OSI Model,osi model,6,1,2026-10-20 22:32:00,2026-10-20,synthetic_simulation
+SRC-00201,STU-0069,1,Engineering Mathematics I,PYQ Explorer,8086 Architecture,8086 architecture,8,1,2026-11-07 09:35:00,2026-11-07,synthetic_simulation
+SRC-00202,STU-0021,180,Advanced AI Elective,PYQ Explorer,Bernoulli Equation,bernoulli equation,4,1,2026-10-01 12:45:00,2026-10-01,synthetic_simulation
+SRC-00203,STU-0079,11,Environmental Studies,Smart Notes,Backpropagation,backpropagation,5,1,2026-10-24 20:33:00,2026-10-24,synthetic_simulation
+SRC-00204,STU-0096,141,Mini Project,PYQ Explorer,A* Algorithm,a* algorithm,9,1,2026-10-16 21:24:00,2026-10-16,synthetic_simulation
+SRC-00205,STU-0006,168,Communication Skills,Smart Notes,DFA vs NFA,dfa vs nfa,6,1,2026-10-06 15:13:00,2026-10-06,synthetic_simulation
+SRC-00206,STU-0067,60,Machine Learning,Smart Notes,thevenin theorem,thevenin theorem,7,1,2026-10-06 21:08:00,2026-10-06,synthetic_simulation
+SRC-00207,STU-0055,81,IoT (Elective),Smart Notes,Schrödinger equation,schrödinger equation,7,1,2026-10-13 16:57:00,2026-10-13,synthetic_simulation
+SRC-00208,STU-0080,5,Engineering Chemistry,Smart Notes,Linear Regression,linear regression,0,0,2026-10-22 04:12:00,2026-10-22,synthetic_simulation
+SRC-00209,STU-0047,175,Data Warehousing & Mining,PYQ Explorer,CNN Architecture,cnn architecture,10,1,2026-11-10 22:10:00,2026-11-10,synthetic_simulation
+SRC-00210,STU-0009,167,Engineering Drawing,PYQ Explorer,OSI Model,osi model,2,1,2026-10-09 17:10:00,2026-10-09,synthetic_simulation
+SRC-00211,STU-0039,173,Statistics for AI / Probability,PYQ Explorer,Backpropagation,backpropagation,4,1,2026-10-11 18:27:00,2026-10-11,synthetic_simulation
+SRC-00212,STU-0019,23,Software Engineering,Smart Notes,Linear Regression,linear regression,5,1,2026-10-25 14:19:00,2026-10-25,synthetic_simulation
+SRC-00213,STU-0011,61,Cloud Computing,Smart Notes,OSI Model,osi model,6,1,2026-10-03 00:40:00,2026-10-03,synthetic_simulation
+SRC-00214,STU-0068,14,Data Structures,PYQ Explorer,QuickSort,quicksort,4,1,2026-10-05 19:28:00,2026-10-05,synthetic_simulation
+SRC-00215,STU-0027,48,Data Structures,Smart Notes,Binary Search Tree,binary search tree,8,1,2026-11-12 20:20:00,2026-11-12,synthetic_simulation
+SRC-00216,STU-0002,17,Object Oriented Programming,PYQ Explorer,8086 Architecture,8086 architecture,11,1,2026-11-04 14:44:00,2026-11-04,synthetic_simulation
+SRC-00217,STU-0100,60,Machine Learning,PYQ Explorer,Virtual Memory,virtual memory,6,1,2026-11-15 19:42:00,2026-11-15,synthetic_simulation
+SRC-00218,STU-0037,30,Big Data Analytics,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,9,1,2026-10-11 20:54:00,2026-10-11,synthetic_simulation
+SRC-00219,STU-0085,51,Object Oriented Programming,Smart Notes,8086 Architecture,8086 architecture,2,1,2026-10-19 18:44:00,2026-10-19,synthetic_simulation
+SRC-00220,STU-0019,141,Mini Project,Smart Notes,Linear Regression,linear regression,8,1,2026-09-22 18:40:00,2026-09-22,synthetic_simulation
+SRC-00221,STU-0015,79,Microwave Engineering,Smart Notes,Bernoulli Equation,bernoulli equation,9,1,2026-12-03 18:43:00,2026-12-03,synthetic_simulation
+SRC-00222,STU-0040,90,Control Systems,Smart Notes,QuickSort,quicksort,5,1,2026-09-06 07:12:00,2026-09-06,synthetic_simulation
+SRC-00223,STU-0016,11,Environmental Studies,Smart Notes,Thevenin Theorem,thevenin theorem,9,1,2026-10-26 07:21:00,2026-10-26,synthetic_simulation
+SRC-00224,STU-0046,4,Basic Electrical Engineering,Smart Notes,Transformer EMF,transformer emf,0,0,2026-12-03 15:02:00,2026-12-03,synthetic_simulation
+SRC-00225,STU-0068,13,Discrete Mathematics,PYQ Explorer,Schrödinger equation,schrödinger equation,0,0,2026-10-07 18:28:00,2026-10-07,synthetic_simulation
+SRC-00226,STU-0111,8,Programming in C,PYQ Explorer,Deadlock,deadlock,5,1,2026-10-10 22:18:00,2026-10-10,synthetic_simulation
+SRC-00227,STU-0049,24,Theory of Computer Science,Smart Notes,QuickSort,quicksort,2,1,2026-11-13 22:06:00,2026-11-13,synthetic_simulation
+SRC-00228,STU-0052,12,Engineering Mathematics III,Smart Notes,A* Algorithm,a* algorithm,10,1,2026-11-21 22:33:00,2026-11-21,synthetic_simulation
+SRC-00229,STU-0001,171,Analysis of Algorithms,PYQ Explorer,DFA vs NFA,dfa vs nfa,3,1,2026-09-07 00:35:00,2026-09-07,synthetic_simulation
+SRC-00230,STU-0025,125,Industrial Engineering,PYQ Explorer,Thevenin Theorem,thevenin theorem,1,1,2026-11-07 22:32:00,2026-11-07,synthetic_simulation
+SRC-00231,STU-0021,160,Basic Electrical Engineering,Smart Notes,PID Controller,pid controller,0,0,2026-10-16 16:55:00,2026-10-16,synthetic_simulation
+SRC-00232,STU-0008,49,Digital Logic,PYQ Explorer,PID Controller,pid controller,4,1,2026-09-19 17:22:00,2026-09-19,synthetic_simulation
+SRC-00233,STU-0095,66,Network Theory,Smart Notes,Virtual Memory,virtual memory,11,1,2026-12-03 17:53:00,2026-12-03,synthetic_simulation
+SRC-00234,STU-0054,180,Advanced AI Elective,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,0,0,2026-10-20 22:08:00,2026-10-20,synthetic_simulation
+SRC-00235,STU-0027,48,Data Structures,PYQ Explorer,Bernoulli Equation,bernoulli equation,9,1,2026-11-19 20:20:00,2026-11-19,synthetic_simulation
+SRC-00236,STU-0048,90,Control Systems,Smart Notes,QuickSort,quicksort,0,0,2026-11-02 19:56:00,2026-11-02,synthetic_simulation
+SRC-00237,STU-0114,153,Human Machine Interaction,Smart Notes,a* algorithm,a* algorithm,7,1,2026-09-27 18:56:00,2026-09-27,synthetic_simulation
+SRC-00238,STU-0049,151,Deep Learning (Elective),PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,2,1,2026-11-27 21:00:00,2026-11-27,synthetic_simulation
+SRC-00239,STU-0104,44,Computer Vision,PYQ Explorer,A* Algorithm,a* algorithm,7,1,2026-10-29 00:50:00,2026-10-29,synthetic_simulation
+SRC-00240,STU-0008,51,Object Oriented Programming,PYQ Explorer,linear regression,linear regression,7,1,2026-10-29 22:42:00,2026-10-29,synthetic_simulation
+SRC-00241,STU-0048,92,Power Systems II,PYQ Explorer,Binary Search Tree,binary search tree,2,1,2026-10-07 19:04:00,2026-10-07,synthetic_simulation
+SRC-00242,STU-0079,4,Basic Electrical Engineering,PYQ Explorer,Thevenin Theorem,thevenin theorem,4,1,2026-11-12 18:31:00,2026-11-12,synthetic_simulation
+SRC-00243,STU-0082,109,Water Resources Engineering,PYQ Explorer,OSI Model,osi model,11,1,2026-09-13 02:50:00,2026-09-13,synthetic_simulation
+SRC-00244,STU-0025,111,Engineering Mathematics III,Smart Notes,tcp vs udp,tcp vs udp,2,1,2026-11-13 12:26:00,2026-11-13,synthetic_simulation
+SRC-00245,STU-0021,166,Programming in C / Python,PYQ Explorer,tcp vs udp,tcp vs udp,4,1,2026-11-27 18:11:00,2026-11-27,synthetic_simulation
+SRC-00246,STU-0013,70,Engineering Mathematics IV,Smart Notes,Thevenin Theorem,thevenin theorem,0,0,2026-09-12 16:09:00,2026-09-12,synthetic_simulation
+SRC-00247,STU-0026,39,Machine Learning,Smart Notes,Schrödinger equation,schrödinger equation,0,0,2026-10-03 15:46:00,2026-10-03,synthetic_simulation
+SRC-00248,STU-0045,78,Embedded Systems,Smart Notes,Rank of Matrix,rank of matrix,8,1,2026-11-23 06:43:00,2026-11-23,synthetic_simulation
+SRC-00249,STU-0119,56,Software Engineering,PYQ Explorer,PID Controller,pid controller,5,1,2026-10-25 11:20:00,2026-10-25,synthetic_simulation
+SRC-00250,STU-0088,84,Electrical Machines I,Smart Notes,Binary Search Tree,binary search tree,4,1,2026-10-17 19:12:00,2026-10-17,synthetic_simulation
+SRC-00251,STU-0048,86,Analog Electronics,PYQ Explorer,PID Controller,pid controller,7,1,2026-10-15 16:43:00,2026-10-15,synthetic_simulation
+SRC-00252,STU-0038,22,Computer Networks,PYQ Explorer,BERT,bert,11,1,2026-11-20 18:52:00,2026-11-20,synthetic_simulation
+SRC-00253,STU-0053,1,Engineering Mathematics I,Smart Notes,Schrödinger equation,schrödinger equation,0,0,2026-11-30 17:17:00,2026-11-30,synthetic_simulation
+SRC-00254,STU-0082,102,Engineering Mathematics IV,PYQ Explorer,Binary Search Tree,binary search tree,8,1,2026-11-25 16:08:00,2026-11-25,synthetic_simulation
+SRC-00255,STU-0039,170,Mini Project,PYQ Explorer,linear regression,linear regression,0,0,2026-10-21 11:43:00,2026-10-21,synthetic_simulation
+SRC-00256,STU-0108,44,Computer Vision,Smart Notes,Thevenin Theorem,thevenin theorem,9,1,2026-10-18 19:06:00,2026-10-18,synthetic_simulation
+SRC-00257,STU-0095,72,Digital Communication,Smart Notes,Backpropagation,backpropagation,5,1,2026-09-29 20:35:00,2026-09-29,synthetic_simulation
+SRC-00258,STU-0060,109,Water Resources Engineering,PYQ Explorer,Backpropagation,backpropagation,6,1,2026-10-12 19:39:00,2026-10-12,synthetic_simulation
+SRC-00259,STU-0048,96,Electric Vehicles (Elective),Smart Notes,Backpropagation,backpropagation,4,1,2026-11-17 16:52:00,2026-11-17,synthetic_simulation
+SRC-00260,STU-0007,96,Electric Vehicles (Elective),PYQ Explorer,backpropagation,backpropagation,11,1,2026-09-03 07:03:00,2026-09-03,synthetic_simulation
+SRC-00261,STU-0103,40,Database Management Systems,PYQ Explorer,Transformer EMF,transformer emf,2,1,2026-09-20 19:51:00,2026-09-20,synthetic_simulation
+SRC-00262,STU-0117,41,Big Data Analytics,PYQ Explorer,cnn architecture,cnn architecture,10,1,2026-10-12 11:58:00,2026-10-12,synthetic_simulation
+SRC-00263,STU-0074,149,Cryptography & Network Security,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,3,1,2026-09-19 11:29:00,2026-09-19,synthetic_simulation
+SRC-00264,STU-0024,26,Machine Learning,PYQ Explorer,BERT,bert,5,1,2026-11-24 07:38:00,2026-11-24,synthetic_simulation
+SRC-00265,STU-0084,144,Theoretical Computer Science,PYQ Explorer,Rank of Matrix,rank of matrix,9,1,2026-11-15 20:36:00,2026-11-15,synthetic_simulation
+SRC-00266,STU-0108,170,Mini Project,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,2,1,2026-10-20 19:56:00,2026-10-20,synthetic_simulation
+SRC-00267,STU-0064,120,Mechatronics,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,9,1,2026-11-05 10:43:00,2026-11-05,synthetic_simulation
+SRC-00268,STU-0087,6,Engineering Mathematics II,Smart Notes,PID Controller,pid controller,10,1,2026-09-14 19:33:00,2026-09-14,synthetic_simulation
+SRC-00269,STU-0048,95,Smart Grid (Elective),PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,6,1,2026-09-25 18:08:00,2026-09-25,synthetic_simulation
+SRC-00270,STU-0074,31,IoT / Blockchain (Elective),PYQ Explorer,QuickSort,quicksort,9,1,2026-10-04 19:52:00,2026-10-04,synthetic_simulation
+SRC-00271,STU-0056,133,Engineering Mathematics II,PYQ Explorer,binary search tree,binary search tree,8,1,2026-11-29 12:09:00,2026-11-29,synthetic_simulation
+SRC-00272,STU-0093,11,Environmental Studies,Smart Notes,Schrödinger equation,schrödinger equation,10,1,2026-10-29 11:42:00,2026-10-29,synthetic_simulation
+SRC-00273,STU-0120,5,Engineering Chemistry,Smart Notes,Transformer EMF,transformer emf,7,1,2026-09-17 21:33:00,2026-09-17,synthetic_simulation
+SRC-00274,STU-0093,10,Communication Skills,Smart Notes,QuickSort,quicksort,11,1,2026-10-07 10:40:00,2026-10-07,synthetic_simulation
+SRC-00275,STU-0021,36,Digital Logic,PYQ Explorer,A* Algorithm,a* algorithm,1,1,2026-10-11 07:40:00,2026-10-11,synthetic_simulation
+SRC-00276,STU-0044,80,Optical Communication,Smart Notes,TCP vs UDP,tcp vs udp,4,1,2026-10-21 20:31:00,2026-10-21,synthetic_simulation
+SRC-00277,STU-0111,6,Engineering Mathematics II,Smart Notes,Deadlock,deadlock,0,0,2026-11-15 10:46:00,2026-11-15,synthetic_simulation
+SRC-00278,STU-0078,175,Data Warehousing & Mining,PYQ Explorer,A* Algorithm,a* algorithm,9,1,2026-09-19 12:46:00,2026-09-19,synthetic_simulation
+SRC-00279,STU-0017,25,Web Technology,PYQ Explorer,TCP vs UDP,tcp vs udp,11,1,2026-11-12 18:05:00,2026-11-12,synthetic_simulation
+SRC-00280,STU-0002,154,Blockchain / Advanced Elective,PYQ Explorer,CNN Architecture,cnn architecture,4,1,2026-11-24 10:06:00,2026-11-24,synthetic_simulation
+SRC-00281,STU-0022,15,Digital Logic & Computer Architecture,PYQ Explorer,OSI Model,osi model,5,1,2026-10-26 22:25:00,2026-10-26,synthetic_simulation
+SRC-00282,STU-0089,72,Digital Communication,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,3,1,2026-12-02 05:49:00,2026-12-02,synthetic_simulation
+SRC-00283,STU-0078,166,Programming in C / Python,Smart Notes,Virtual Memory,virtual memory,4,1,2026-10-02 10:20:00,2026-10-02,synthetic_simulation
+SRC-00284,STU-0106,45,Cloud Computing,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,5,1,2026-09-28 11:44:00,2026-09-28,synthetic_simulation
+SRC-00285,STU-0008,63,Big Data Analytics,PYQ Explorer,BERT,bert,9,1,2026-10-18 14:52:00,2026-10-18,synthetic_simulation
+SRC-00286,STU-0043,30,Big Data Analytics,Smart Notes,PID Controller,pid controller,10,1,2026-11-06 03:20:00,2026-11-06,synthetic_simulation
+SRC-00287,STU-0021,38,Artificial Intelligence,PYQ Explorer,8086 architecture,8086 architecture,11,1,2026-10-05 23:35:00,2026-10-05,synthetic_simulation
+SRC-00288,STU-0017,143,Computer Organization & Architecture,PYQ Explorer,8086 Architecture,8086 architecture,2,1,2026-09-30 19:57:00,2026-09-30,synthetic_simulation
+SRC-00289,STU-0119,52,Database Management Systems,Smart Notes,Virtual Memory,virtual memory,2,1,2026-11-23 22:36:00,2026-11-23,synthetic_simulation
+SRC-00290,STU-0118,19,Engineering Mathematics IV,PYQ Explorer,QuickSort,quicksort,7,1,2026-12-05 09:47:00,2026-12-05,synthetic_simulation
+SRC-00291,STU-0093,2,Engineering Physics,Smart Notes,Binary Search Tree,binary search tree,1,1,2026-10-20 20:22:00,2026-10-20,synthetic_simulation
+SRC-00292,STU-0094,77,VLSI Design,Smart Notes,CNN Architecture,cnn architecture,4,1,2026-10-28 15:04:00,2026-10-28,synthetic_simulation
+SRC-00293,STU-0103,179,Internet of Things (IoT),PYQ Explorer,PID Controller,pid controller,5,1,2026-11-09 17:31:00,2026-11-09,synthetic_simulation
+SRC-00294,STU-0009,171,Analysis of Algorithms,Smart Notes,8086 Architecture,8086 architecture,7,1,2026-12-05 11:50:00,2026-12-05,synthetic_simulation
+SRC-00295,STU-0027,62,Information Security,PYQ Explorer,OSI Model,osi model,6,1,2026-10-26 00:01:00,2026-10-26,synthetic_simulation
+SRC-00296,STU-0100,60,Machine Learning,Smart Notes,QuickSort,quicksort,5,1,2026-09-18 05:51:00,2026-09-18,synthetic_simulation
+SRC-00297,STU-0015,65,Engineering Mathematics III,Smart Notes,Virtual Memory,virtual memory,10,1,2026-09-16 18:32:00,2026-09-16,synthetic_simulation
+SRC-00298,STU-0091,8,Programming in C,Smart Notes,Backpropagation,backpropagation,7,1,2026-10-15 10:24:00,2026-10-15,synthetic_simulation
+SRC-00299,STU-0063,77,VLSI Design,Smart Notes,Deadlock,deadlock,9,1,2026-10-04 23:04:00,2026-10-04,synthetic_simulation
+SRC-00300,STU-0113,41,Big Data Analytics,Smart Notes,8086 Architecture,8086 architecture,2,1,2026-11-16 21:15:00,2026-11-16,synthetic_simulation
+SRC-00301,STU-0035,2,Engineering Physics,PYQ Explorer,Transformer EMF,transformer emf,4,1,2026-11-30 19:48:00,2026-11-30,synthetic_simulation
+SRC-00302,STU-0063,73,Control Systems,PYQ Explorer,Virtual Memory,virtual memory,10,1,2026-10-21 21:14:00,2026-10-21,synthetic_simulation
+SRC-00303,STU-0061,54,Operating Systems,PYQ Explorer,Thevenin Theorem,thevenin theorem,9,1,2026-12-05 22:31:00,2026-12-05,synthetic_simulation
+SRC-00304,STU-0052,141,Mini Project,PYQ Explorer,Rank of Matrix,rank of matrix,8,1,2026-10-02 21:28:00,2026-10-02,synthetic_simulation
+SRC-00305,STU-0056,19,Engineering Mathematics IV,PYQ Explorer,cnn architecture,cnn architecture,3,1,2026-10-12 14:24:00,2026-10-12,synthetic_simulation
+SRC-00306,STU-0086,66,Network Theory,Smart Notes,Deadlock,deadlock,1,1,2026-10-09 19:17:00,2026-10-09,synthetic_simulation
+SRC-00307,STU-0046,7,Basic Electronics Engineering,Smart Notes,Thevenin Theorem,thevenin theorem,1,1,2026-09-15 09:00:00,2026-09-15,synthetic_simulation
+SRC-00308,STU-0079,5,Engineering Chemistry,PYQ Explorer,OSI Model,osi model,9,1,2026-09-13 20:56:00,2026-09-13,synthetic_simulation
+SRC-00309,STU-0038,141,Mini Project,Smart Notes,A* Algorithm,a* algorithm,0,0,2026-10-31 09:27:00,2026-10-31,synthetic_simulation
+SRC-00310,STU-0075,141,Mini Project,Smart Notes,TCP vs UDP,tcp vs udp,6,1,2026-10-11 07:45:00,2026-10-11,synthetic_simulation
+SRC-00311,STU-0047,43,Natural Language Processing,Smart Notes,Transformer EMF,transformer emf,9,1,2026-11-30 10:55:00,2026-11-30,synthetic_simulation
+SRC-00312,STU-0117,43,Natural Language Processing,Smart Notes,Rank of Matrix,rank of matrix,9,1,2026-09-11 01:48:00,2026-09-11,synthetic_simulation
+SRC-00313,STU-0028,83,Network Theory,Smart Notes,Linear Regression,linear regression,2,1,2026-11-22 06:07:00,2026-11-22,synthetic_simulation
+SRC-00314,STU-0001,38,Artificial Intelligence,Smart Notes,8086 Architecture,8086 architecture,10,1,2026-10-08 10:23:00,2026-10-08,synthetic_simulation
+SRC-00315,STU-0082,99,Structural Analysis I,Smart Notes,Bernoulli Equation,bernoulli equation,6,1,2026-10-17 16:44:00,2026-10-17,synthetic_simulation
+SRC-00316,STU-0035,8,Programming in C,PYQ Explorer,Rank of Matrix,rank of matrix,4,1,2026-10-24 06:30:00,2026-10-24,synthetic_simulation
+SRC-00317,STU-0010,102,Engineering Mathematics IV,Smart Notes,BERT,bert,7,1,2026-12-03 16:37:00,2026-12-03,synthetic_simulation
+SRC-00318,STU-0076,67,Electronic Devices & Circuits,PYQ Explorer,QuickSort,quicksort,0,0,2026-09-20 14:12:00,2026-09-20,synthetic_simulation
+SRC-00319,STU-0015,68,Digital Electronics,Smart Notes,8086 Architecture,8086 architecture,3,1,2026-09-08 19:12:00,2026-09-08,synthetic_simulation
+SRC-00320,STU-0073,82,Engineering Mathematics III,PYQ Explorer,PID Controller,pid controller,1,1,2026-09-05 10:39:00,2026-09-05,synthetic_simulation
+SRC-00321,STU-0036,112,Strength of Materials,PYQ Explorer,TCP vs UDP,tcp vs udp,2,1,2026-10-10 18:52:00,2026-10-10,synthetic_simulation
+SRC-00322,STU-0068,19,Engineering Mathematics IV,PYQ Explorer,QuickSort,quicksort,3,1,2026-10-02 18:23:00,2026-10-02,synthetic_simulation
+SRC-00323,STU-0022,21,Operating Systems,PYQ Explorer,Backpropagation,backpropagation,6,1,2026-09-15 18:04:00,2026-09-15,synthetic_simulation
+SRC-00324,STU-0074,132,Environmental Studies,PYQ Explorer,DFA vs NFA,dfa vs nfa,9,1,2026-10-22 07:54:00,2026-10-22,synthetic_simulation
+SRC-00325,STU-0065,58,Data Warehousing & Mining,PYQ Explorer,A* Algorithm,a* algorithm,5,1,2026-09-11 19:18:00,2026-09-11,synthetic_simulation
+SRC-00326,STU-0069,1,Engineering Mathematics I,PYQ Explorer,Thevenin Theorem,thevenin theorem,4,1,2026-10-28 17:23:00,2026-10-28,synthetic_simulation
+SRC-00327,STU-0021,44,Computer Vision,Smart Notes,Backpropagation,backpropagation,1,1,2026-11-10 17:17:00,2026-11-10,synthetic_simulation
+SRC-00328,STU-0100,61,Cloud Computing,PYQ Explorer,Linear Regression,linear regression,8,1,2026-11-23 16:40:00,2026-11-23,synthetic_simulation
+SRC-00329,STU-0052,29,Information & Network Security,Smart Notes,Bernoulli Equation,bernoulli equation,8,1,2026-11-19 18:27:00,2026-11-19,synthetic_simulation
+SRC-00330,STU-0077,129,Engineering Chemistry I,PYQ Explorer,CNN Architecture,cnn architecture,1,1,2026-11-25 15:49:00,2026-11-25,synthetic_simulation
+SRC-00331,STU-0056,138,Communication Skills,Smart Notes,Deadlock,deadlock,6,1,2026-11-29 22:59:00,2026-11-29,synthetic_simulation
+SRC-00332,STU-0057,72,Digital Communication,Smart Notes,OSI Model,osi model,1,1,2026-11-25 02:03:00,2026-11-25,synthetic_simulation
+SRC-00333,STU-0076,73,Control Systems,Smart Notes,OSI Model,osi model,1,1,2026-11-07 23:13:00,2026-11-07,synthetic_simulation
+SRC-00334,STU-0113,160,Basic Electrical Engineering,PYQ Explorer,Transformer EMF,transformer emf,7,1,2026-12-02 15:09:00,2026-12-02,synthetic_simulation
+SRC-00335,STU-0110,24,Theory of Computer Science,PYQ Explorer,QuickSort,quicksort,8,1,2026-11-04 10:23:00,2026-11-04,synthetic_simulation
+SRC-00336,STU-0036,113,Applied Thermodynamics,PYQ Explorer,transformer emf,transformer emf,8,1,2026-10-20 08:52:00,2026-10-20,synthetic_simulation
+SRC-00337,STU-0079,10,Communication Skills,PYQ Explorer,Rank of Matrix,rank of matrix,0,0,2026-10-30 22:36:00,2026-10-30,synthetic_simulation
+SRC-00338,STU-0001,183,Blockchain / Advanced Elective,PYQ Explorer,Thevenin Theorem,thevenin theorem,0,0,2026-09-16 12:45:00,2026-09-16,synthetic_simulation
+SRC-00339,STU-0106,165,Engineering Chemistry II,Smart Notes,TCP vs UDP,tcp vs udp,1,1,2026-10-02 16:28:00,2026-10-02,synthetic_simulation
+SRC-00340,STU-0053,5,Engineering Chemistry,PYQ Explorer,A* Algorithm,a* algorithm,3,1,2026-09-18 01:03:00,2026-09-18,synthetic_simulation
+SRC-00341,STU-0037,141,Mini Project,PYQ Explorer,PID Controller,pid controller,8,1,2026-11-24 02:30:00,2026-11-24,synthetic_simulation
+SRC-00342,STU-0058,64,Mobile Computing (Elective),Smart Notes,DFA vs NFA,dfa vs nfa,8,1,2026-10-05 19:35:00,2026-10-05,synthetic_simulation
+SRC-00343,STU-0065,64,Mobile Computing (Elective),Smart Notes,Bernoulli Equation,bernoulli equation,2,1,2026-09-28 16:03:00,2026-09-28,synthetic_simulation
+SRC-00344,STU-0032,122,Machine Design II,PYQ Explorer,TCP vs UDP,tcp vs udp,3,1,2026-09-08 20:29:00,2026-09-08,synthetic_simulation
+SRC-00345,STU-0069,9,Engineering Drawing,Smart Notes,A* Algorithm,a* algorithm,2,1,2026-10-02 20:26:00,2026-10-02,synthetic_simulation
+SRC-00346,STU-0006,37,Engineering Mathematics IV,Smart Notes,OSI Model,osi model,0,0,2026-12-04 21:09:00,2026-12-04,synthetic_simulation
+SRC-00347,STU-0049,27,Artificial Intelligence,PYQ Explorer,Thevenin Theorem,thevenin theorem,2,1,2026-12-05 20:27:00,2026-12-05,synthetic_simulation
+SRC-00348,STU-0070,50,Computer Organization,PYQ Explorer,schrödinger equation,schrödinger equation,2,1,2026-10-24 23:40:00,2026-10-24,synthetic_simulation
+SRC-00349,STU-0018,101,Surveying,PYQ Explorer,Thevenin Theorem,thevenin theorem,8,1,2026-12-03 16:10:00,2026-12-03,synthetic_simulation
+SRC-00350,STU-0067,50,Computer Organization,PYQ Explorer,A* Algorithm,a* algorithm,6,1,2026-10-03 08:39:00,2026-10-03,synthetic_simulation
+SRC-00351,STU-0027,58,Data Warehousing & Mining,PYQ Explorer,BERT,bert,1,1,2026-10-21 10:11:00,2026-10-21,synthetic_simulation
+SRC-00352,STU-0086,76,Wireless Communication,PYQ Explorer,Deadlock,deadlock,10,1,2026-11-07 18:34:00,2026-11-07,synthetic_simulation
+SRC-00353,STU-0093,5,Engineering Chemistry,PYQ Explorer,Virtual Memory,virtual memory,2,1,2026-10-29 12:43:00,2026-10-29,synthetic_simulation
+SRC-00354,STU-0018,103,Structural Analysis II,Smart Notes,CNN Architecture,cnn architecture,4,1,2026-09-16 07:21:00,2026-09-16,synthetic_simulation
+SRC-00355,STU-0102,42,Deep Learning,Smart Notes,Thevenin Theorem,thevenin theorem,6,1,2026-10-05 16:00:00,2026-10-05,synthetic_simulation
+SRC-00356,STU-0107,153,Human Machine Interaction,Smart Notes,Transformer EMF,transformer emf,2,1,2026-11-27 20:57:00,2026-11-27,synthetic_simulation
+SRC-00357,STU-0118,149,Cryptography & Network Security,PYQ Explorer,CNN Architecture,cnn architecture,3,1,2026-09-12 00:43:00,2026-09-12,synthetic_simulation
+SRC-00358,STU-0070,50,Computer Organization,PYQ Explorer,OSI Model,osi model,11,1,2026-09-12 21:33:00,2026-09-12,synthetic_simulation
+SRC-00359,STU-0115,127,Engineering Mathematics I,PYQ Explorer,Linear Regression,linear regression,7,1,2026-11-27 08:06:00,2026-11-27,synthetic_simulation
+SRC-00360,STU-0083,17,Object Oriented Programming,PYQ Explorer,CNN Architecture,cnn architecture,4,1,2026-10-22 15:21:00,2026-10-22,synthetic_simulation
+SRC-00361,STU-0049,31,IoT / Blockchain (Elective),PYQ Explorer,Deadlock,deadlock,3,1,2026-09-10 16:17:00,2026-09-10,synthetic_simulation
+SRC-00362,STU-0096,141,Mini Project,Smart Notes,Linear Regression,linear regression,9,1,2026-12-02 10:05:00,2026-12-02,synthetic_simulation
+SRC-00363,STU-0108,166,Programming in C / Python,PYQ Explorer,Thevenin Theorem,thevenin theorem,2,1,2026-10-18 21:24:00,2026-10-18,synthetic_simulation
+SRC-00364,STU-0053,11,Environmental Studies,PYQ Explorer,Backpropagation,backpropagation,3,1,2026-09-16 19:47:00,2026-09-16,synthetic_simulation
+SRC-00365,STU-0088,83,Network Theory,PYQ Explorer,Thevenin Theorem,thevenin theorem,10,1,2026-09-24 16:47:00,2026-09-24,synthetic_simulation
+SRC-00366,STU-0104,170,Mini Project,PYQ Explorer,Bernoulli Equation,bernoulli equation,8,1,2026-10-12 12:15:00,2026-10-12,synthetic_simulation
+SRC-00367,STU-0013,81,IoT (Elective),Smart Notes,Deadlock,deadlock,8,1,2026-11-09 19:36:00,2026-11-09,synthetic_simulation
+SRC-00368,STU-0090,11,Environmental Studies,PYQ Explorer,TCP vs UDP,tcp vs udp,7,1,2026-10-10 07:33:00,2026-10-10,synthetic_simulation
+SRC-00369,STU-0012,4,Basic Electrical Engineering,PYQ Explorer,BERT,bert,0,0,2026-10-07 15:55:00,2026-10-07,synthetic_simulation
+SRC-00370,STU-0094,81,IoT (Elective),PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,6,1,2026-09-24 18:51:00,2026-09-24,synthetic_simulation
+SRC-00371,STU-0062,48,Data Structures,PYQ Explorer,8086 Architecture,8086 architecture,8,1,2026-11-01 17:24:00,2026-11-01,synthetic_simulation
+SRC-00372,STU-0054,174,Computer Networks,PYQ Explorer,DFA vs NFA,dfa vs nfa,10,1,2026-10-27 07:39:00,2026-10-27,synthetic_simulation
+SRC-00373,STU-0085,48,Data Structures,PYQ Explorer,A* Algorithm,a* algorithm,11,1,2026-10-09 19:57:00,2026-10-09,synthetic_simulation
+SRC-00374,STU-0008,61,Cloud Computing,Smart Notes,Schrödinger equation,schrödinger equation,2,1,2026-11-20 04:41:00,2026-11-20,synthetic_simulation
+SRC-00375,STU-0012,3,Engineering Mechanics,PYQ Explorer,Rank of Matrix,rank of matrix,11,1,2026-10-13 23:38:00,2026-10-13,synthetic_simulation
+SRC-00376,STU-0035,1,Engineering Mathematics I,PYQ Explorer,8086 Architecture,8086 architecture,5,1,2026-09-29 04:01:00,2026-09-29,synthetic_simulation
+SRC-00377,STU-0026,39,Machine Learning,PYQ Explorer,A* Algorithm,a* algorithm,4,1,2026-12-04 23:35:00,2026-12-04,synthetic_simulation
+SRC-00378,STU-0078,173,Statistics for AI / Probability,PYQ Explorer,A* Algorithm,a* algorithm,8,1,2026-11-22 12:46:00,2026-11-22,synthetic_simulation
+SRC-00379,STU-0038,21,Operating Systems,Smart Notes,Virtual Memory,virtual memory,10,1,2026-11-29 23:36:00,2026-11-29,synthetic_simulation
+SRC-00380,STU-0007,91,Power Electronics,Smart Notes,Bernoulli Equation,bernoulli equation,7,1,2026-10-02 22:27:00,2026-10-02,synthetic_simulation
+SRC-00381,STU-0042,4,Basic Electrical Engineering,PYQ Explorer,Thevenin Theorem,thevenin theorem,10,1,2026-09-18 04:39:00,2026-09-18,synthetic_simulation
+SRC-00382,STU-0060,110,Earthquake Engineering (Elective),Smart Notes,OSI Model,osi model,8,1,2026-11-03 16:38:00,2026-11-03,synthetic_simulation
+SRC-00383,STU-0074,20,Database Management Systems,PYQ Explorer,BERT,bert,0,0,2026-10-01 11:41:00,2026-10-01,synthetic_simulation
+SRC-00384,STU-0078,174,Computer Networks,Smart Notes,8086 Architecture,8086 architecture,9,1,2026-09-14 14:36:00,2026-09-14,synthetic_simulation
+SRC-00385,STU-0092,9,Engineering Drawing,Smart Notes,Deadlock,deadlock,0,0,2026-10-11 11:11:00,2026-10-11,synthetic_simulation
+SRC-00386,STU-0063,77,VLSI Design,PYQ Explorer,Linear Regression,linear regression,0,0,2026-09-02 22:33:00,2026-09-02,synthetic_simulation
+SRC-00387,STU-0042,9,Engineering Drawing,Smart Notes,Schrödinger equation,schrödinger equation,9,1,2026-11-13 19:06:00,2026-11-13,synthetic_simulation
+SRC-00388,STU-0003,11,Environmental Studies,Smart Notes,Bernoulli Equation,bernoulli equation,6,1,2026-11-29 09:50:00,2026-11-29,synthetic_simulation
+SRC-00389,STU-0072,114,Fluid Mechanics,PYQ Explorer,Backpropagation,backpropagation,2,1,2026-11-16 10:07:00,2026-11-16,synthetic_simulation
+SRC-00390,STU-0044,81,IoT (Elective),Smart Notes,Backpropagation,backpropagation,11,1,2026-09-05 20:41:00,2026-09-05,synthetic_simulation
+SRC-00391,STU-0024,140,Computer Graphics,PYQ Explorer,8086 Architecture,8086 architecture,9,1,2026-10-17 13:01:00,2026-10-17,synthetic_simulation
+SRC-00392,STU-0114,141,Mini Project,Smart Notes,Binary Search Tree,binary search tree,9,1,2026-11-09 06:31:00,2026-11-09,synthetic_simulation
+SRC-00393,STU-0024,21,Operating Systems,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,10,1,2026-11-07 20:12:00,2026-11-07,synthetic_simulation
+SRC-00394,STU-0093,7,Basic Electronics Engineering,PYQ Explorer,8086 Architecture,8086 architecture,8,1,2026-10-21 22:05:00,2026-10-21,synthetic_simulation
+SRC-00395,STU-0119,64,Mobile Computing (Elective),PYQ Explorer,Linear Regression,linear regression,8,1,2026-10-05 21:50:00,2026-10-05,synthetic_simulation
+SRC-00396,STU-0095,77,VLSI Design,PYQ Explorer,PID Controller,pid controller,11,1,2026-09-11 13:22:00,2026-09-11,synthetic_simulation
+SRC-00397,STU-0048,89,Power Systems I,PYQ Explorer,A* Algorithm,a* algorithm,0,0,2026-11-17 07:38:00,2026-11-17,synthetic_simulation
+SRC-00398,STU-0075,146,Web Engineering,Smart Notes,Transformer EMF,transformer emf,11,1,2026-09-06 16:47:00,2026-09-06,synthetic_simulation
+SRC-00399,STU-0112,79,Microwave Engineering,PYQ Explorer,8086 Architecture,8086 architecture,7,1,2026-10-10 13:33:00,2026-10-10,synthetic_simulation
+SRC-00400,STU-0043,12,Engineering Mathematics III,PYQ Explorer,Virtual Memory,virtual memory,0,0,2026-12-01 11:39:00,2026-12-01,synthetic_simulation
+SRC-00401,STU-0070,64,Mobile Computing (Elective),PYQ Explorer,Rank of Matrix,rank of matrix,1,1,2026-10-15 07:41:00,2026-10-15,synthetic_simulation
+SRC-00402,STU-0078,37,Engineering Mathematics IV,PYQ Explorer,Bernoulli Equation,bernoulli equation,6,1,2026-10-31 19:12:00,2026-10-31,synthetic_simulation
+SRC-00403,STU-0032,120,Mechatronics,PYQ Explorer,OSI Model,osi model,1,1,2026-10-10 16:41:00,2026-10-10,synthetic_simulation
+SRC-00404,STU-0017,20,Database Management Systems,Smart Notes,Deadlock,deadlock,11,1,2026-11-15 18:33:00,2026-11-15,synthetic_simulation
+SRC-00405,STU-0010,100,Geotechnical Engineering I,Smart Notes,Linear Regression,linear regression,8,1,2026-10-09 20:03:00,2026-10-09,synthetic_simulation
+SRC-00406,STU-0033,26,Machine Learning,PYQ Explorer,tcp vs udp,tcp vs udp,1,1,2026-12-05 17:10:00,2026-12-05,synthetic_simulation
+SRC-00407,STU-0059,159,Engineering Chemistry I,PYQ Explorer,Transformer EMF,transformer emf,4,1,2026-11-11 20:28:00,2026-11-11,synthetic_simulation
+SRC-00408,STU-0003,1,Engineering Mathematics I,PYQ Explorer,Virtual Memory,virtual memory,8,1,2026-11-24 06:58:00,2026-11-24,synthetic_simulation
+SRC-00409,STU-0063,70,Engineering Mathematics IV,Smart Notes,CNN Architecture,cnn architecture,7,1,2026-10-29 13:27:00,2026-10-29,synthetic_simulation
+SRC-00410,STU-0014,59,Artificial Intelligence,Smart Notes,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,0,0,2026-10-29 15:15:00,2026-10-29,synthetic_simulation
+SRC-00411,STU-0120,8,Programming in C,PYQ Explorer,QuickSort,quicksort,8,1,2026-09-19 14:48:00,2026-09-19,synthetic_simulation
+SRC-00412,STU-0094,66,Network Theory,Smart Notes,Bernoulli Equation,bernoulli equation,6,1,2026-09-06 12:08:00,2026-09-06,synthetic_simulation
+SRC-00413,STU-0063,65,Engineering Mathematics III,PYQ Explorer,Linear Regression,linear regression,9,1,2026-11-08 06:40:00,2026-11-08,synthetic_simulation
+SRC-00414,STU-0046,10,Communication Skills,PYQ Explorer,Bernoulli Equation,bernoulli equation,0,0,2026-09-30 10:32:00,2026-09-30,synthetic_simulation
+SRC-00415,STU-0051,10,Communication Skills,Smart Notes,Backpropagation,backpropagation,9,1,2026-11-16 18:11:00,2026-11-16,synthetic_simulation
+SRC-00416,STU-0059,33,Data Structures,PYQ Explorer,A* Algorithm,a* algorithm,3,1,2026-10-12 15:10:00,2026-10-12,synthetic_simulation
+SRC-00417,STU-0117,40,Database Management Systems,Smart Notes,OSI Model,osi model,4,1,2026-10-23 14:04:00,2026-10-23,synthetic_simulation
+SRC-00418,STU-0056,13,Discrete Mathematics,PYQ Explorer,Bernoulli Equation,bernoulli equation,7,1,2026-10-30 20:52:00,2026-10-30,synthetic_simulation
+SRC-00419,STU-0044,71,Analog Communication,PYQ Explorer,Backpropagation,backpropagation,8,1,2026-12-05 19:53:00,2026-12-05,synthetic_simulation
+SRC-00420,STU-0080,2,Engineering Physics,PYQ Explorer,Normalization 1NF 2NF 3NF,normalization 1nf 2nf 3nf,10,1,2026-10-31 08:38:00,2026-10-31,synthetic_simulation
+SRC-00421,STU-0113,176,Reinforcement Learning / Elective,Smart Notes,QuickSort,quicksort,11,1,2026-09-26 22:04:00,2026-09-26,synthetic_simulation
+SRC-00422,STU-0003,9,Engineering Drawing,Smart Notes,QuickSort,quicksort,1,1,2026-09-06 02:21:00,2026-09-06,synthetic_simulation
+SRC-00423,STU-0091,4,Basic Electrical Engineering,Smart Notes,DFA vs NFA,dfa vs nfa,0,0,2026-09-08 14:02:00,2026-09-08,synthetic_simulation
+SRC-00424,STU-0022,141,Mini Project,PYQ Explorer,Thevenin Theorem,thevenin theorem,11,1,2026-10-21 20:49:00,2026-10-21,synthetic_simulation
+SRC-00425,STU-0046,8,Programming in C,PYQ Explorer,PID Controller,pid controller,4,1,2026-11-18 21:38:00,2026-11-18,synthetic_simulation
+SRC-00426,STU-0041,11,Environmental Studies,PYQ Explorer,DFA vs NFA,dfa vs nfa,7,1,2026-09-06 17:29:00,2026-09-06,synthetic_simulation
+SRC-00427,STU-0022,128,Engineering Physics I,PYQ Explorer,Bernoulli Equation,bernoulli equation,3,1,2026-10-18 11:03:00,2026-10-18,synthetic_simulation
+SRC-00428,STU-0053,5,Engineering Chemistry,PYQ Explorer,Bernoulli Equation,bernoulli equation,5,1,2026-10-07 18:49:00,2026-10-07,synthetic_simulation
+SRC-00429,STU-0002,23,Software Engineering,Smart Notes,DFA vs NFA,dfa vs nfa,2,1,2026-11-02 16:56:00,2026-11-02,synthetic_simulation
+SRC-00430,STU-0013,74,Microcontrollers,Smart Notes,TCP vs UDP,tcp vs udp,3,1,2026-11-20 19:05:00,2026-11-20,synthetic_simulation
+SRC-00431,STU-0101,84,Electrical Machines I,PYQ Explorer,BERT,bert,11,1,2026-10-01 20:11:00,2026-10-01,synthetic_simulation
+SRC-00432,STU-0021,182,AI Ethics & Governance,PYQ Explorer,Virtual Memory,virtual memory,9,1,2026-11-21 17:12:00,2026-11-21,synthetic_simulation
+SRC-00433,STU-0092,5,Engineering Chemistry,PYQ Explorer,A* Algorithm,a* algorithm,11,1,2026-12-04 16:50:00,2026-12-04,synthetic_simulation
+SRC-00434,STU-0058,53,Engineering Mathematics IV,PYQ Explorer,QuickSort,quicksort,6,1,2026-10-01 20:37:00,2026-10-01,synthetic_simulation

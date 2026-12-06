@@ -1,0 +1,204 @@
+branch_id,academic_year,semester,subject_name,data_origin
+Common,1,1,Engineering Mathematics I,actual_codebase
+Common,1,1,Engineering Physics,actual_codebase
+Common,1,1,Engineering Mechanics,actual_codebase
+Common,1,1,Basic Electrical Engineering,actual_codebase
+Common,1,1,Engineering Chemistry,actual_codebase
+Common,1,2,Engineering Mathematics II,actual_codebase
+Common,1,2,Basic Electronics Engineering,actual_codebase
+Common,1,2,Programming in C,actual_codebase
+Common,1,2,Engineering Drawing,actual_codebase
+Common,1,2,Communication Skills,actual_codebase
+Common,1,2,Environmental Studies,actual_codebase
+CE,2,3,Engineering Mathematics III,actual_codebase
+CE,2,3,Discrete Mathematics,actual_codebase
+CE,2,3,Data Structures,actual_codebase
+CE,2,3,Digital Logic & Computer Architecture,actual_codebase
+CE,2,3,Computer Organization,actual_codebase
+CE,2,4,Object Oriented Programming,actual_codebase
+CE,2,4,Microprocessor,actual_codebase
+CE,3,5,Engineering Mathematics IV,actual_codebase
+CE,3,5,Database Management Systems,actual_codebase
+CE,3,5,Operating Systems,actual_codebase
+CE,3,5,Computer Networks,actual_codebase
+CE,3,6,Software Engineering,actual_codebase
+CE,3,6,Theory of Computer Science,actual_codebase
+CE,3,6,Web Technology,actual_codebase
+CE,4,7,Machine Learning,actual_codebase
+CE,4,7,Artificial Intelligence,actual_codebase
+CE,4,7,Cloud Computing,actual_codebase
+CE,4,8,Information & Network Security,actual_codebase
+CE,4,8,Big Data Analytics,actual_codebase
+CE,4,8,IoT / Blockchain (Elective),actual_codebase
+AIML,2,3,Engineering Mathematics III,actual_codebase
+AIML,2,3,Data Structures,actual_codebase
+AIML,2,3,Discrete Mathematics,actual_codebase
+AIML,2,3,Python Programming,actual_codebase
+AIML,2,3,Digital Logic,actual_codebase
+AIML,3,5,Engineering Mathematics IV,actual_codebase
+AIML,3,5,Artificial Intelligence,actual_codebase
+AIML,3,5,Machine Learning,actual_codebase
+AIML,3,5,Database Management Systems,actual_codebase
+AIML,3,6,Big Data Analytics,actual_codebase
+AIML,4,7,Deep Learning,actual_codebase
+AIML,4,7,Natural Language Processing,actual_codebase
+AIML,4,7,Computer Vision,actual_codebase
+AIML,4,8,Cloud Computing,actual_codebase
+AIML,4,8,Data Visualization (Elective),actual_codebase
+IT,2,3,Engineering Mathematics III,actual_codebase
+IT,2,3,Data Structures,actual_codebase
+IT,2,3,Digital Logic,actual_codebase
+IT,2,3,Computer Organization,actual_codebase
+IT,2,4,Object Oriented Programming,actual_codebase
+IT,2,4,Database Management Systems,actual_codebase
+IT,3,5,Engineering Mathematics IV,actual_codebase
+IT,3,5,Operating Systems,actual_codebase
+IT,3,5,Computer Networks,actual_codebase
+IT,3,5,Software Engineering,actual_codebase
+IT,3,6,Web Technology,actual_codebase
+IT,3,6,Data Warehousing & Mining,actual_codebase
+IT,4,7,Artificial Intelligence,actual_codebase
+IT,4,7,Machine Learning,actual_codebase
+IT,4,7,Cloud Computing,actual_codebase
+IT,4,8,Information Security,actual_codebase
+IT,4,8,Big Data Analytics,actual_codebase
+IT,4,8,Mobile Computing (Elective),actual_codebase
+EXTC,2,3,Engineering Mathematics III,actual_codebase
+EXTC,2,3,Network Theory,actual_codebase
+EXTC,2,3,Electronic Devices & Circuits,actual_codebase
+EXTC,2,3,Digital Electronics,actual_codebase
+EXTC,2,3,Signals & Systems,actual_codebase
+EXTC,3,5,Engineering Mathematics IV,actual_codebase
+EXTC,3,5,Analog Communication,actual_codebase
+EXTC,3,5,Digital Communication,actual_codebase
+EXTC,3,5,Control Systems,actual_codebase
+EXTC,3,6,Microcontrollers,actual_codebase
+EXTC,3,6,Electromagnetic Engineering,actual_codebase
+EXTC,4,7,Wireless Communication,actual_codebase
+EXTC,4,7,VLSI Design,actual_codebase
+EXTC,4,7,Embedded Systems,actual_codebase
+EXTC,4,8,Microwave Engineering,actual_codebase
+EXTC,4,8,Optical Communication,actual_codebase
+EXTC,4,8,IoT (Elective),actual_codebase
+Electrical,2,3,Engineering Mathematics III,actual_codebase
+Electrical,2,3,Network Theory,actual_codebase
+Electrical,2,3,Electrical Machines I,actual_codebase
+Electrical,2,4,Measurements & Instrumentation,actual_codebase
+Electrical,2,4,Analog Electronics,actual_codebase
+Electrical,3,5,Engineering Mathematics IV,actual_codebase
+Electrical,3,5,Electrical Machines II,actual_codebase
+Electrical,3,5,Power Systems I,actual_codebase
+Electrical,3,6,Control Systems,actual_codebase
+Electrical,3,6,Power Electronics,actual_codebase
+Electrical,4,7,Power Systems II,actual_codebase
+Electrical,4,7,Switchgear & Protection,actual_codebase
+Electrical,4,8,Renewable Energy Systems,actual_codebase
+Electrical,4,8,Smart Grid (Elective),actual_codebase
+Electrical,4,8,Electric Vehicles (Elective),actual_codebase
+Civil,2,3,Engineering Mathematics III,actual_codebase
+Civil,2,3,Strength of Materials,actual_codebase
+Civil,2,3,Structural Analysis I,actual_codebase
+Civil,2,3,Geotechnical Engineering I,actual_codebase
+Civil,2,3,Surveying,actual_codebase
+Civil,3,5,Engineering Mathematics IV,actual_codebase
+Civil,3,5,Structural Analysis II,actual_codebase
+Civil,3,5,Design of RCC Structures,actual_codebase
+Civil,3,6,Transportation Engineering,actual_codebase
+Civil,3,6,Environmental Engineering,actual_codebase
+Civil,4,7,Design of Steel Structures,actual_codebase
+Civil,4,7,Construction Planning & Management,actual_codebase
+Civil,4,8,Water Resources Engineering,actual_codebase
+Civil,4,8,Earthquake Engineering (Elective),actual_codebase
+Mechanical,2,3,Engineering Mathematics III,actual_codebase
+Mechanical,2,3,Strength of Materials,actual_codebase
+Mechanical,2,3,Applied Thermodynamics,actual_codebase
+Mechanical,2,3,Fluid Mechanics,actual_codebase
+Mechanical,2,3,Manufacturing Processes,actual_codebase
+Mechanical,3,5,Engineering Mathematics IV,actual_codebase
+Mechanical,3,5,Machine Design I,actual_codebase
+Mechanical,3,5,Heat Transfer,actual_codebase
+Mechanical,3,6,Dynamics of Machinery,actual_codebase
+Mechanical,3,6,Mechatronics,actual_codebase
+Mechanical,3,6,CAD/CAM,actual_codebase
+Mechanical,4,7,Machine Design II,actual_codebase
+Mechanical,4,7,Refrigeration & Air Conditioning,actual_codebase
+Mechanical,4,7,Power Engineering,actual_codebase
+Mechanical,4,8,Industrial Engineering,actual_codebase
+Mechanical,4,8,Automobile Engineering (Elective),actual_codebase
+CE,1,1,Engineering Mathematics I,actual_codebase
+CE,1,1,Engineering Physics I,actual_codebase
+CE,1,1,Engineering Chemistry I,actual_codebase
+CE,1,1,Basic Electrical Engineering,actual_codebase
+CE,1,1,Engineering Mechanics,actual_codebase
+CE,1,1,Environmental Studies,actual_codebase
+CE,1,2,Engineering Mathematics II,actual_codebase
+CE,1,2,Engineering Physics II,actual_codebase
+CE,1,2,Engineering Chemistry II,actual_codebase
+CE,1,2,Programming in C,actual_codebase
+CE,1,2,Engineering Drawing,actual_codebase
+CE,1,2,Communication Skills,actual_codebase
+CE,2,3,Digital Logic Design,actual_codebase
+CE,2,3,Computer Graphics,actual_codebase
+CE,2,3,Mini Project,actual_codebase
+CE,2,4,Engineering Mathematics IV,actual_codebase
+CE,2,4,Analysis of Algorithms,actual_codebase
+CE,2,4,Computer Organization & Architecture,actual_codebase
+CE,2,4,Operating Systems,actual_codebase
+CE,2,4,Database Management Systems,actual_codebase
+CE,2,4,Mini Project,actual_codebase
+CE,3,5,Theoretical Computer Science,actual_codebase
+CE,3,5,Microprocessors,actual_codebase
+CE,3,5,Web Engineering,actual_codebase
+CE,3,5,Artificial Intelligence,actual_codebase
+CE,3,5,Mini Project,actual_codebase
+CE,3,6,System Programming & Compiler Construction,actual_codebase
+CE,3,6,Distributed Systems,actual_codebase
+CE,3,6,Cryptography & Network Security,actual_codebase
+CE,3,6,Machine Learning,actual_codebase
+CE,3,6,Mini Project,actual_codebase
+CE,4,7,Big Data Analytics,actual_codebase
+CE,4,7,Internet of Things (IoT),actual_codebase
+CE,4,7,Deep Learning (Elective),actual_codebase
+CE,4,7,Project Work – I,actual_codebase
+CE,4,8,Human Machine Interaction,actual_codebase
+CE,4,8,Blockchain / Advanced Elective,actual_codebase
+CE,4,8,Project Work – II,actual_codebase
+CE,4,8,Internship / Seminar,actual_codebase
+AIML,1,1,Engineering Mathematics I,actual_codebase
+AIML,1,1,Engineering Physics I,actual_codebase
+AIML,1,1,Engineering Chemistry I,actual_codebase
+AIML,1,1,Basic Electrical Engineering,actual_codebase
+AIML,1,1,Engineering Mechanics,actual_codebase
+AIML,1,1,Environmental Studies,actual_codebase
+AIML,1,2,Engineering Mathematics II,actual_codebase
+AIML,1,2,Engineering Physics II,actual_codebase
+AIML,1,2,Engineering Chemistry II,actual_codebase
+AIML,1,2,Programming in C / Python,actual_codebase
+AIML,1,2,Engineering Drawing,actual_codebase
+AIML,1,2,Communication Skills,actual_codebase
+AIML,2,3,Digital Logic Design,actual_codebase
+AIML,2,3,Mini Project,actual_codebase
+AIML,2,4,Engineering Mathematics IV,actual_codebase
+AIML,2,4,Analysis of Algorithms,actual_codebase
+AIML,2,4,Database Management Systems,actual_codebase
+AIML,2,4,Operating Systems,actual_codebase
+AIML,2,4,Statistics for AI / Probability,actual_codebase
+AIML,2,4,Mini Project,actual_codebase
+AIML,3,5,Computer Networks,actual_codebase
+AIML,3,5,Data Warehousing & Mining,actual_codebase
+AIML,3,5,Natural Language Processing,actual_codebase
+AIML,3,5,Mini Project,actual_codebase
+AIML,3,6,Deep Learning,actual_codebase
+AIML,3,6,Computer Vision,actual_codebase
+AIML,3,6,Reinforcement Learning / Elective,actual_codebase
+AIML,3,6,Software Engineering,actual_codebase
+AIML,3,6,Mini Project,actual_codebase
+AIML,4,7,MLOps / AI Deployment,actual_codebase
+AIML,4,7,Cloud Computing,actual_codebase
+AIML,4,7,Internet of Things (IoT),actual_codebase
+AIML,4,7,Advanced AI Elective,actual_codebase
+AIML,4,7,Project Work – I,actual_codebase
+AIML,4,8,AI Ethics & Governance,actual_codebase
+AIML,4,8,Blockchain / Advanced Elective,actual_codebase
+AIML,4,8,Project Work – II,actual_codebase
+AIML,4,8,Internship / Seminar,actual_codebase

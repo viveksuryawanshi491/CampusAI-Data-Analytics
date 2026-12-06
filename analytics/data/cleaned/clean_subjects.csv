@@ -1,0 +1,194 @@
+subject_id,branch_id,academic_year,semester,subject_name,data_origin
+1,Common,1,1,Engineering Mathematics I,actual_codebase
+2,Common,1,1,Engineering Physics,actual_codebase
+3,Common,1,1,Engineering Mechanics,actual_codebase
+4,Common,1,1,Basic Electrical Engineering,actual_codebase
+5,Common,1,1,Engineering Chemistry,actual_codebase
+6,Common,1,2,Engineering Mathematics II,actual_codebase
+7,Common,1,2,Basic Electronics Engineering,actual_codebase
+8,Common,1,2,Programming in C,actual_codebase
+9,Common,1,2,Engineering Drawing,actual_codebase
+10,Common,1,2,Communication Skills,actual_codebase
+11,Common,1,2,Environmental Studies,actual_codebase
+12,CE,2,3,Engineering Mathematics III,actual_codebase
+13,CE,2,3,Discrete Mathematics,actual_codebase
+14,CE,2,3,Data Structures,actual_codebase
+15,CE,2,3,Digital Logic & Computer Architecture,actual_codebase
+16,CE,2,3,Computer Organization,actual_codebase
+17,CE,2,4,Object Oriented Programming,actual_codebase
+18,CE,2,4,Microprocessor,actual_codebase
+19,CE,3,5,Engineering Mathematics IV,actual_codebase
+20,CE,3,5,Database Management Systems,actual_codebase
+21,CE,3,5,Operating Systems,actual_codebase
+22,CE,3,5,Computer Networks,actual_codebase
+23,CE,3,6,Software Engineering,actual_codebase
+24,CE,3,6,Theory of Computer Science,actual_codebase
+25,CE,3,6,Web Technology,actual_codebase
+26,CE,4,7,Machine Learning,actual_codebase
+27,CE,4,7,Artificial Intelligence,actual_codebase
+28,CE,4,7,Cloud Computing,actual_codebase
+29,CE,4,8,Information & Network Security,actual_codebase
+30,CE,4,8,Big Data Analytics,actual_codebase
+31,CE,4,8,IoT / Blockchain (Elective),actual_codebase
+32,AIML,2,3,Engineering Mathematics III,actual_codebase
+33,AIML,2,3,Data Structures,actual_codebase
+34,AIML,2,3,Discrete Mathematics,actual_codebase
+35,AIML,2,3,Python Programming,actual_codebase
+36,AIML,2,3,Digital Logic,actual_codebase
+37,AIML,3,5,Engineering Mathematics IV,actual_codebase
+38,AIML,3,5,Artificial Intelligence,actual_codebase
+39,AIML,3,5,Machine Learning,actual_codebase
+40,AIML,3,5,Database Management Systems,actual_codebase
+41,AIML,3,6,Big Data Analytics,actual_codebase
+42,AIML,4,7,Deep Learning,actual_codebase
+43,AIML,4,7,Natural Language Processing,actual_codebase
+44,AIML,4,7,Computer Vision,actual_codebase
+45,AIML,4,8,Cloud Computing,actual_codebase
+46,AIML,4,8,Data Visualization (Elective),actual_codebase
+47,IT,2,3,Engineering Mathematics III,actual_codebase
+48,IT,2,3,Data Structures,actual_codebase
+49,IT,2,3,Digital Logic,actual_codebase
+50,IT,2,3,Computer Organization,actual_codebase
+51,IT,2,4,Object Oriented Programming,actual_codebase
+52,IT,2,4,Database Management Systems,actual_codebase
+53,IT,3,5,Engineering Mathematics IV,actual_codebase
+54,IT,3,5,Operating Systems,actual_codebase
+55,IT,3,5,Computer Networks,actual_codebase
+56,IT,3,5,Software Engineering,actual_codebase
+57,IT,3,6,Web Technology,actual_codebase
+58,IT,3,6,Data Warehousing & Mining,actual_codebase
+59,IT,4,7,Artificial Intelligence,actual_codebase
+60,IT,4,7,Machine Learning,actual_codebase
+61,IT,4,7,Cloud Computing,actual_codebase
+62,IT,4,8,Information Security,actual_codebase
+63,IT,4,8,Big Data Analytics,actual_codebase
+64,IT,4,8,Mobile Computing (Elective),actual_codebase
+65,EXTC,2,3,Engineering Mathematics III,actual_codebase
+66,EXTC,2,3,Network Theory,actual_codebase
+67,EXTC,2,3,Electronic Devices & Circuits,actual_codebase
+68,EXTC,2,3,Digital Electronics,actual_codebase
+69,EXTC,2,3,Signals & Systems,actual_codebase
+70,EXTC,3,5,Engineering Mathematics IV,actual_codebase
+71,EXTC,3,5,Analog Communication,actual_codebase
+72,EXTC,3,5,Digital Communication,actual_codebase
+73,EXTC,3,5,Control Systems,actual_codebase
+74,EXTC,3,6,Microcontrollers,actual_codebase
+75,EXTC,3,6,Electromagnetic Engineering,actual_codebase
+76,EXTC,4,7,Wireless Communication,actual_codebase
+77,EXTC,4,7,VLSI Design,actual_codebase
+78,EXTC,4,7,Embedded Systems,actual_codebase
+79,EXTC,4,8,Microwave Engineering,actual_codebase
+80,EXTC,4,8,Optical Communication,actual_codebase
+81,EXTC,4,8,IoT (Elective),actual_codebase
+82,Electrical,2,3,Engineering Mathematics III,actual_codebase
+83,Electrical,2,3,Network Theory,actual_codebase
+84,Electrical,2,3,Electrical Machines I,actual_codebase
+85,Electrical,2,4,Measurements & Instrumentation,actual_codebase
+86,Electrical,2,4,Analog Electronics,actual_codebase
+87,Electrical,3,5,Engineering Mathematics IV,actual_codebase
+88,Electrical,3,5,Electrical Machines II,actual_codebase
+89,Electrical,3,5,Power Systems I,actual_codebase
+90,Electrical,3,6,Control Systems,actual_codebase
+91,Electrical,3,6,Power Electronics,actual_codebase
+92,Electrical,4,7,Power Systems II,actual_codebase
+93,Electrical,4,7,Switchgear & Protection,actual_codebase
+94,Electrical,4,8,Renewable Energy Systems,actual_codebase
+95,Electrical,4,8,Smart Grid (Elective),actual_codebase
+96,Electrical,4,8,Electric Vehicles (Elective),actual_codebase
+97,Civil,2,3,Engineering Mathematics III,actual_codebase
+98,Civil,2,3,Strength of Materials,actual_codebase
+99,Civil,2,3,Structural Analysis I,actual_codebase
+100,Civil,2,3,Geotechnical Engineering I,actual_codebase
+101,Civil,2,3,Surveying,actual_codebase
+102,Civil,3,5,Engineering Mathematics IV,actual_codebase
+103,Civil,3,5,Structural Analysis II,actual_codebase
+104,Civil,3,5,Design of RCC Structures,actual_codebase
+105,Civil,3,6,Transportation Engineering,actual_codebase
+106,Civil,3,6,Environmental Engineering,actual_codebase
+107,Civil,4,7,Design of Steel Structures,actual_codebase
+108,Civil,4,7,Construction Planning & Management,actual_codebase
+109,Civil,4,8,Water Resources Engineering,actual_codebase
+110,Civil,4,8,Earthquake Engineering (Elective),actual_codebase
+111,Mechanical,2,3,Engineering Mathematics III,actual_codebase
+112,Mechanical,2,3,Strength of Materials,actual_codebase
+113,Mechanical,2,3,Applied Thermodynamics,actual_codebase
+114,Mechanical,2,3,Fluid Mechanics,actual_codebase
+115,Mechanical,2,3,Manufacturing Processes,actual_codebase
+116,Mechanical,3,5,Engineering Mathematics IV,actual_codebase
+117,Mechanical,3,5,Machine Design I,actual_codebase
+118,Mechanical,3,5,Heat Transfer,actual_codebase
+119,Mechanical,3,6,Dynamics of Machinery,actual_codebase
+120,Mechanical,3,6,Mechatronics,actual_codebase
+121,Mechanical,3,6,CAD/CAM,actual_codebase
+122,Mechanical,4,7,Machine Design II,actual_codebase
+123,Mechanical,4,7,Refrigeration & Air Conditioning,actual_codebase
+124,Mechanical,4,7,Power Engineering,actual_codebase
+125,Mechanical,4,8,Industrial Engineering,actual_codebase
+126,Mechanical,4,8,Automobile Engineering (Elective),actual_codebase
+127,CE,1,1,Engineering Mathematics I,actual_codebase
+128,CE,1,1,Engineering Physics I,actual_codebase
+129,CE,1,1,Engineering Chemistry I,actual_codebase
+130,CE,1,1,Basic Electrical Engineering,actual_codebase
+131,CE,1,1,Engineering Mechanics,actual_codebase
+132,CE,1,1,Environmental Studies,actual_codebase
+133,CE,1,2,Engineering Mathematics II,actual_codebase
+134,CE,1,2,Engineering Physics II,actual_codebase
+135,CE,1,2,Engineering Chemistry II,actual_codebase
+136,CE,1,2,Programming in C,actual_codebase
+137,CE,1,2,Engineering Drawing,actual_codebase
+138,CE,1,2,Communication Skills,actual_codebase
+139,CE,2,3,Digital Logic Design,actual_codebase
+140,CE,2,3,Computer Graphics,actual_codebase
+141,CE,2,3,Mini Project,actual_codebase
+142,CE,2,4,Analysis of Algorithms,actual_codebase
+143,CE,2,4,Computer Organization & Architecture,actual_codebase
+144,CE,3,5,Theoretical Computer Science,actual_codebase
+145,CE,3,5,Microprocessors,actual_codebase
+146,CE,3,5,Web Engineering,actual_codebase
+147,CE,3,6,System Programming & Compiler Construction,actual_codebase
+148,CE,3,6,Distributed Systems,actual_codebase
+149,CE,3,6,Cryptography & Network Security,actual_codebase
+150,CE,4,7,Internet of Things (IoT),actual_codebase
+151,CE,4,7,Deep Learning (Elective),actual_codebase
+152,CE,4,7,Project Work – I,actual_codebase
+153,CE,4,8,Human Machine Interaction,actual_codebase
+154,CE,4,8,Blockchain / Advanced Elective,actual_codebase
+155,CE,4,8,Project Work – II,actual_codebase
+156,CE,4,8,Internship / Seminar,actual_codebase
+157,AIML,1,1,Engineering Mathematics I,actual_codebase
+158,AIML,1,1,Engineering Physics I,actual_codebase
+159,AIML,1,1,Engineering Chemistry I,actual_codebase
+160,AIML,1,1,Basic Electrical Engineering,actual_codebase
+161,AIML,1,1,Engineering Mechanics,actual_codebase
+162,AIML,1,1,Environmental Studies,actual_codebase
+163,AIML,1,2,Engineering Mathematics II,actual_codebase
+164,AIML,1,2,Engineering Physics II,actual_codebase
+165,AIML,1,2,Engineering Chemistry II,actual_codebase
+166,AIML,1,2,Programming in C / Python,actual_codebase
+167,AIML,1,2,Engineering Drawing,actual_codebase
+168,AIML,1,2,Communication Skills,actual_codebase
+169,AIML,2,3,Digital Logic Design,actual_codebase
+170,AIML,2,3,Mini Project,actual_codebase
+171,AIML,2,4,Analysis of Algorithms,actual_codebase
+172,AIML,2,4,Operating Systems,actual_codebase
+173,AIML,2,4,Statistics for AI / Probability,actual_codebase
+174,AIML,3,5,Computer Networks,actual_codebase
+175,AIML,3,5,Data Warehousing & Mining,actual_codebase
+176,AIML,3,6,Reinforcement Learning / Elective,actual_codebase
+177,AIML,3,6,Software Engineering,actual_codebase
+178,AIML,4,7,MLOps / AI Deployment,actual_codebase
+179,AIML,4,7,Internet of Things (IoT),actual_codebase
+180,AIML,4,7,Advanced AI Elective,actual_codebase
+181,AIML,4,7,Project Work – I,actual_codebase
+182,AIML,4,8,AI Ethics & Governance,actual_codebase
+183,AIML,4,8,Blockchain / Advanced Elective,actual_codebase
+184,AIML,4,8,Project Work – II,actual_codebase
+185,AIML,4,8,Internship / Seminar,actual_codebase
+186,EXTC,1,1,General Engineering,synthetic_simulation
+187,Common,1,1,General Engineering,synthetic_simulation
+188,CE,1,1,General Engineering,synthetic_simulation
+189,Mechanical,1,1,General Engineering,synthetic_simulation
+190,AIML,1,1,General Engineering,synthetic_simulation
+191,IT,1,1,General Engineering,synthetic_simulation
+192,Civil,1,1,General Engineering,synthetic_simulation
+193,Electrical,1,1,General Engineering,synthetic_simulation

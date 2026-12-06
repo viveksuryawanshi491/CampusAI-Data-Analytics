@@ -1,0 +1,215 @@
+raw_pyq_id,branch_id,semester,subject_name,question_text,topic,exam_session,exam_year,marks,question_type,source_file,data_origin
+PYQ-ACT-0001,Common,1,Engineering Mathematics I,Explain Rank of Matrix,Engineering Mathematics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0002,Common,1,Engineering Mathematics I,Solve Euler's Theorem,Engineering Mathematics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0003,Common,1,Engineering Physics,Explain interference in thin films,Quantum & Wave Physics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0004,Common,1,Engineering Physics,Derive Schrödinger's wave equation,Quantum & Wave Physics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0005,Common,1,Engineering Physics,What is Superconductivity?,Quantum & Wave Physics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0006,Common,1,Engineering Physics,Explain Hall Effect,Quantum & Wave Physics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0007,Common,1,Engineering Chemistry,Green Chemistry Principles,Applied Chemistry,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0008,Common,1,Engineering Chemistry,Hardness of Water,Applied Chemistry,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0009,Common,2,Programming in C,Structure of C Program,C Programming Basics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0010,Common,2,Programming in C,Pointers in C,C Programming Basics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0011,CE,3,Data Structures,Stack vs Queue,Data Structures & Trees,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0012,CE,3,Data Structures,Explain QuickSort,Data Structures & Trees,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0013,CE,4,Object Oriented Programming,Explain Class and Object,Object Oriented Concepts,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0014,CE,4,Object Oriented Programming,Inheritance types,Object Oriented Concepts,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0015,CE,4,Microprocessor,8086 Architecture,Microprocessor Architecture,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0016,CE,5,Database Management Systems,Normalization 1NF 2NF 3NF,Database Design & SQL,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0017,CE,5,Database Management Systems,SQL vs NoSQL,Database Design & SQL,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0018,CE,5,Operating Systems,Process vs Thread,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0019,CE,5,Operating Systems,Deadlock Conditions,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0020,CE,5,Computer Networks,OSI Model Layers,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0021,CE,5,Computer Networks,TCP vs UDP,Computer & Wireless Networks,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0022,CE,6,Theory of Computer Science,DFA vs NFA,Automata & Formal Languages,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0023,CE,6,Theory of Computer Science,Turing Machine,Automata & Formal Languages,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0024,CE,7,Machine Learning,Supervised vs Unsupervised,Machine Learning & Stats,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0025,CE,7,Machine Learning,Linear Regression,Machine Learning & Stats,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0026,CE,7,Artificial Intelligence,A* Algorithm,AI Search & Reasoning,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0027,CE,7,Artificial Intelligence,Minimax Algorithm,AI Search & Reasoning,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0028,CE,7,Cloud Computing,IaaS PaaS SaaS,Cloud Computing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0029,CE,7,Cloud Computing,AWS vs Azure,Cloud Computing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0030,AIML,3,Python Programming,List vs Tuple,Python Programming,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0031,AIML,3,Python Programming,Pandas Basics,Python Programming,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0032,AIML,7,Deep Learning,CNN Architecture,Deep Learning,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0033,AIML,7,Deep Learning,Vanishing Gradient Problem,Deep Learning,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0034,AIML,7,Natural Language Processing,Tokenization,Natural Language Processing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0035,AIML,7,Natural Language Processing,BERT Model,Natural Language Processing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0036,EXTC,3,Network Theory,Kirchhoff's Laws,Cloud Computing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0037,EXTC,3,Network Theory,Thevenin's Theorem,Engineering Mathematics,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0038,EXTC,3,Electronic Devices & Circuits,BJT Biasing,Electronics & Control,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0039,EXTC,3,Electronic Devices & Circuits,MOSFET Characteristics,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0040,EXTC,3,Signals & Systems,Fourier Transform,Electronics & Control,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0041,EXTC,5,Analog Communication,AM vs FM,Communication Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0042,EXTC,5,Analog Communication,Superheterodyne Receiver,Communication Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0043,EXTC,5,Control Systems,PID Controller,Electronics & Control,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0044,EXTC,6,Microcontrollers,8051 Architecture,Microprocessor Architecture,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0045,EXTC,6,Electromagnetic Engineering,Maxwell's Equations,Electronics & Control,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0046,EXTC,7,Wireless Communication,GSM Architecture,Computer & Wireless Networks,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0047,EXTC,7,VLSI Design,CMOS Inverter,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0048,EXTC,7,Embedded Systems,RTOS,Operating Systems,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0049,Electrical,3,Electrical Machines I,Transformer EMF Equation,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0050,Electrical,4,Measurements & Instrumentation,Wheatstone Bridge,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0051,Electrical,5,Electrical Machines II,Induction Motor Working,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0052,Electrical,5,Power Systems I,Transmission Line Parameters,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0053,Electrical,6,Power Electronics,SCR Characteristics,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0054,Electrical,7,Switchgear & Protection,Circuit Breakers,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0055,Electrical,8,Renewable Energy Systems,Solar PV Cell,Electrical & Power,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0056,Civil,3,Strength of Materials,Stress Strain Curve,AI Search & Reasoning,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0057,Civil,3,Surveying,Leveling Methods,Civil & Structural,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0058,Civil,5,Design of RCC Structures,Limit State Method,Civil & Structural,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0059,Civil,6,Transportation Engineering,Highway Alignment,Civil & Structural,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0060,Civil,6,Environmental Engineering,Water Treatment Process,Applied Chemistry,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0061,Civil,7,Construction Planning & Management,PERT vs CPM,Civil & Structural,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0062,Mechanical,3,Strength of Materials,SFD and BMD,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0063,Mechanical,3,Applied Thermodynamics,Laws of Thermodynamics,Cloud Computing,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0064,Mechanical,3,Fluid Mechanics,Bernoulli's Equation,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0065,Mechanical,5,Heat Transfer,Conduction Convection Radiation,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0066,Mechanical,6,Mechatronics,Sensors and Actuators,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0067,Mechanical,7,Refrigeration & Air Conditioning,Vapor Compression Cycle,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-ACT-0068,Mechanical,8,Industrial Engineering,Inventory Control,Mechanical & Thermal,Codebase Syllabus,,,Concept / Exam,src/data/academicData.js,actual_codebase
+PYQ-JSX-0001,CE,3,Data Structures,Explain OSI Model with a neat diagram.,Operating Systems,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0002,AIML,3,Data Structures,Differentiate between TCP and UDP.,Computer & Wireless Networks,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0003,CE,4,Analysis of Algorithms,What is a Binary Search Tree? Explain its properties.,Data Structures & Trees,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0004,AIML,4,Statistics for AI / Probability,Explain Central Limit Theorem with its applications in ML.,Engineering Mathematics,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0005,CE,4,Operating Systems,Explain Virtual Memory and Paging.,Operating Systems,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0006,AIML,5,Artificial Intelligence,Differentiate between BFS and DFS.,AI Search & Reasoning,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0007,CE,5,Microprocessors,Explain 8086 Architecture with a neat diagram.,Microprocessor Architecture,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0008,AIML,5,Machine Learning,Explain Linear Regression and cost function.,Operating Systems,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0009,CE,5,theoretical Computer Science,Define Finite Automata and explain its types.,Automata & Formal Languages,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-JSX-0010,AIML,6,Deep Learning,What are Neural Networks? Explain Backpropagation.,Computer & Wireless Networks,PYQ Explorer Bank,,,Theory,src/components/PYQs.jsx,actual_codebase
+PYQ-SIM-0001,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2023,2023,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0002,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0003,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0004,CE,3,Data Structures,  Differentiate between Stack and Queue with applications.  ,Data Structures & Trees,May 2025,2025,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0005,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,Dec 2023,2023,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0006,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,May 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0007,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,May 2022,2022,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0008,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,May 2021,2021,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0009,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,Dec 2021,2021,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0010,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,Dec 2024,2024,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0011,CE,3,Data Structures,What is a Binary Search Tree? Explain insertion and deletion.,Data Structures & Trees,Dec 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0012,CE,3,Data Structures,What is a Binary Search Tree? Explain insertion and deletion.,Data Structures & Trees,May 2025,2025,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0013,CE,3,Data Structures,What is a Binary Search Tree? Explain insertion and deletion.,Data Structures & Trees,May 2023,2023,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0014, ce ,3,Data Structures,What is a Binary Search Tree? Explain insertion and deletion.,Data Structures & Trees,Dec 2024,2024,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0015, ce ,4,Operating Systems,Explain Virtual Memory and Demand Paging with page fault handling.,Operating Systems,May 2023,2023,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0016,CE,4,Operating Systems,Explain Virtual Memory and Demand Paging with page fault handling.,Operating Systems,Dec 2022,2022,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0017,CE,4,Operating Systems,Explain Virtual Memory and Demand Paging with page fault handling.,Operating Systems,May 2021,2021,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0018,CE,4,Operating Systems,Explain Virtual Memory and Demand Paging with page fault handling.,Operating Systems,May 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0019,CE,4,Operating Systems,Explain Virtual Memory and Demand Paging with page fault handling.,Operating Systems,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0020,CE,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,May 2024,2024,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0021,CE,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,Dec 2023,2023,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0022,CE,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,May 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0023,CE,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,Dec 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0024,CE,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,May 2022,2022,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0025, ce ,4,Operating Systems,Differentiate between Process and Thread. State Deadlock conditions.,Operating Systems,Dec 2021,2021,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0026,CE,4,Database Management Systems,"Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",Database Design & SQL,Dec 2024,2024,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0027, ce ,4,Database Management Systems,"Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",Database Design & SQL,May 2022,2022,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0028,CE,4,Database Management Systems,"Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",Database Design & SQL,May 2023,2023,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0029,CE,4,Database Management Systems,"Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",Database Design & SQL,May 2025,2025,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0030,CE,4,Database Management Systems,"Explain Normalization 1NF, 2NF, 3NF and BCNF with examples.",Database Design & SQL,May 2021,2021,,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0031,CE,4,Database Management Systems,Compare SQL vs NoSQL databases for modern web apps.,Database Design & SQL,May 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0032,CE,4,Database Management Systems,Compare SQL vs NoSQL databases for modern web apps.,Database Design & SQL,Dec 2022,2022,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0033,CE,4,Database Management Systems,Compare SQL vs NoSQL databases for modern web apps.,Database Design & SQL,Dec 2021,2021,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0034,CE,4,Database Management Systems,Compare SQL vs NoSQL databases for modern web apps.,Database Design & SQL,Dec 2023,2023,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0035,CE,4,Database Management Systems,Compare SQL vs NoSQL databases for modern web apps.,Database Design & SQL,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0036,CE,5,Computer Networks,Explain OSI Model 7 layers with neat diagram and protocols.,Computer & Wireless Networks,Dec 2023,2023,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0037,CE,5,Computer Networks,Explain OSI Model 7 layers with neat diagram and protocols.,Computer & Wireless Networks,Dec 2021,2021,,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0038,CE,5,Computer Networks,Explain OSI Model 7 layers with neat diagram and protocols.,Computer & Wireless Networks,May 2021,2021,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0039,CE,5,Computer Networks,Explain OSI Model 7 layers with neat diagram and protocols.,Computer & Wireless Networks,Dec 2024,2024,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0040,CE,5,Computer Networks,Differentiate between TCP and UDP headers and reliability.,Computer & Wireless Networks,May 2023,2023,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0041, ce ,5,Computer Networks,Differentiate between TCP and UDP headers and reliability.,Computer & Wireless Networks,Dec 2022,2022,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0042,CE,5,Computer Networks,Differentiate between TCP and UDP headers and reliability.,Computer & Wireless Networks,Dec 2021,2021,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0043,CE,5,Computer Networks,Differentiate between TCP and UDP headers and reliability.,Computer & Wireless Networks,Dec 2023,2023,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0044,CE,5,Computer Networks,Differentiate between TCP and UDP headers and reliability.,Computer & Wireless Networks,May 2021,2021,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0045,CE,5,Theoretical Computer Science,Differentiate between DFA and NFA with conversion example.,Automata & Formal Languages,Dec 2021,2021,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0046,CE,5,Theoretical Computer Science,Differentiate between DFA and NFA with conversion example.,Automata & Formal Languages,May 2022,2022,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0047,CE,5,Theoretical Computer Science,Differentiate between DFA and NFA with conversion example.,Automata & Formal Languages,Dec 2022,2022,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0048,CE,5,Theoretical Computer Science,Differentiate between DFA and NFA with conversion example.,Automata & Formal Languages,May 2024,2024,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0049,CE,5,Theoretical Computer Science,  Differentiate between DFA and NFA with conversion example.  ,Automata & Formal Languages,Dec 2023,2023,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0050,CE,5,Artificial Intelligence,Explain A* Search Algorithm and admissibility of heuristics.,AI Search & Reasoning,May 2021,2021,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0051, ce ,5,Artificial Intelligence,Explain A* Search Algorithm and admissibility of heuristics.,AI Search & Reasoning,Dec 2021,2021,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0052,CE,5,Artificial Intelligence,  Explain A* Search Algorithm and admissibility of heuristics.  ,AI Search & Reasoning,May 2023,2023,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0053,CE,5,Artificial Intelligence,Explain A* Search Algorithm and admissibility of heuristics.,AI Search & Reasoning,May 2025,2025,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0054,CE,6,Machine Learning,Derive Linear Regression cost function and Gradient Descent update.,Machine Learning & Stats,Dec 2023,2023,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0055,CE,6,Machine Learning,Derive Linear Regression cost function and Gradient Descent update.,Machine Learning & Stats,May 2022,2022,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0056,CE,6,Machine Learning,Derive Linear Regression cost function and Gradient Descent update.,Machine Learning & Stats,May 2023,2023,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0057,CE,6,Machine Learning,Derive Linear Regression cost function and Gradient Descent update.,Machine Learning & Stats,May 2021,2021,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0058,CE,6,Machine Learning,Derive Linear Regression cost function and Gradient Descent update.,Machine Learning & Stats,Dec 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0059,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,Dec 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0060,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,May 2025,2025,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0061,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,May 2024,2024,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0062,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0063,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,Dec 2023,2023,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0064,AIML,3,Python Programming,"Differentiate between List, Tuple, and Dictionary in Python.",Python Programming,May 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0065,AIML,5,Machine Learning,Compare Supervised vs Unsupervised Learning with algorithms.,Machine Learning & Stats,Dec 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0066,AIML,5,Machine Learning,Compare Supervised vs Unsupervised Learning with algorithms.,Machine Learning & Stats,Dec 2022,2022,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0067,AIML,5,Machine Learning,Compare Supervised vs Unsupervised Learning with algorithms.,Machine Learning & Stats,May 2021,2021,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0068,AIML,6,Deep Learning,"Explain CNN Architecture (Convolution, Pooling, FC layers).",Deep Learning,Dec 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0069,AIML,6,Deep Learning,"Explain CNN Architecture (Convolution, Pooling, FC layers).",Deep Learning,May 2024,2024,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0070,AIML,6,Deep Learning,"Explain CNN Architecture (Convolution, Pooling, FC layers).",Deep Learning,May 2025,2025,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0071,AIML,6,Deep Learning,"Explain CNN Architecture (Convolution, Pooling, FC layers).",Deep Learning,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0072,AIML,6,Deep Learning,"Explain CNN Architecture (Convolution, Pooling, FC layers).",Deep Learning,Dec 2023,2023,,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0073,AIML,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0074,AIML,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,May 2025,2025,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0075,AIML,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,May 2024,2024,,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0076,AIML,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,May 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0077, aiml ,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,Dec 2022,2022,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0078,AIML,6,Deep Learning,Explain Vanishing Gradient Problem and ReLU/Residual fixes.,Deep Learning,Dec 2021,2021,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0079,AIML,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,Dec 2023,2023,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0080,AIML,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,Dec 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0081,AIML,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,May 2023,2023,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0082, aiml ,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,May 2021,2021,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0083,AIML,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,Dec 2024,2024,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0084,AIML,5,Natural Language Processing,Explain BERT Architecture and Masked Language Modeling.,Natural Language Processing,May 2024,2024,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0085,IT,4,Database Management Systems,Explain ACID properties and Transaction states in DBMS.,Database Design & SQL,Dec 2023,2023,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0086,IT,4,Database Management Systems,Explain ACID properties and Transaction states in DBMS.,Database Design & SQL,May 2025,2025,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0087,IT,4,Database Management Systems,Explain ACID properties and Transaction states in DBMS.,Database Design & SQL,Dec 2022,2022,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0088,IT,4,Database Management Systems,Explain ACID properties and Transaction states in DBMS.,Database Design & SQL,May 2022,2022,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0089,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,May 2025,2025,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0090,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,Dec 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0091,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,Dec 2022,2022,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0092,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,May 2022,2022,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0093,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,Dec 2021,2021,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0094,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,Dec 2023,2023,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0095,IT,5,Operating Systems,"Compare CPU Scheduling algorithms: FCFS, SJF, and Round Robin.",Operating Systems,May 2021,2021,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0096,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,Dec 2023,2023,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0097,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,Dec 2024,2024,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0098,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,Dec 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0099,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,May 2022,2022,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0100,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,May 2024,2024,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0101, extc ,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,May 2021,2021,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0102,EXTC,3,Network Theory,State and prove Thevenin's Theorem with numerical example.,Electronics & Control,May 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0103, extc ,5,Analog Communication,"Compare AM vs FM modulation index, bandwidth, and noise.",Communication Systems,Dec 2021,2021,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0104,EXTC,5,Analog Communication,"Compare AM vs FM modulation index, bandwidth, and noise.",Communication Systems,Dec 2024,2024,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0105,EXTC,5,Analog Communication,"Compare AM vs FM modulation index, bandwidth, and noise.",Communication Systems,Dec 2023,2023,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0106,EXTC,5,Analog Communication,"Compare AM vs FM modulation index, bandwidth, and noise.",Communication Systems,May 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0107,Common,1,Engineering Physics,Derive Schrödinger's time-independent wave equation.,Quantum & Wave Physics,May 2022,2022,,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0108,Common,1,Engineering Physics,  Derive Schrödinger's time-independent wave equation.  ,Quantum & Wave Physics,May 2025,2025,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0109,Common,1,Engineering Physics,Derive Schrödinger's time-independent wave equation.,Quantum & Wave Physics,Dec 2024,2024,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0110,Common,1,Engineering Mathematics I,Find Rank of Matrix using Echelon form and Normal form.,Engineering Mathematics,Dec 2022,2022,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0111,Common,1,Engineering Mathematics I,Find Rank of Matrix using Echelon form and Normal form.,Engineering Mathematics,Dec 2024,2024,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0112,Common,1,Engineering Mathematics I,Find Rank of Matrix using Echelon form and Normal form.,Engineering Mathematics,Dec 2023,2023,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0113,Common,1,Engineering Mathematics I,Find Rank of Matrix using Echelon form and Normal form.,Engineering Mathematics,May 2022,2022,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0114,Common,1,Engineering Mathematics I,Find Rank of Matrix using Echelon form and Normal form.,Engineering Mathematics,May 2025,2025,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0115,Common,1,Engineering Mathematics I,  Find Rank of Matrix using Echelon form and Normal form.  ,Engineering Mathematics,May 2024,2024,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0116,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,Dec 2021,2021,,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0117, mechanical ,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,May 2021,2021,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0118,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,Dec 2024,2024,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0119,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,May 2023,2023,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0120,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,Dec 2023,2023,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0121,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,May 2025,2025,2,Definition,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0122,Mechanical,3,Fluid Mechanics,State and derive Bernoulli's Equation with assumptions.,Mechanical & Thermal,May 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0123,Electrical,3,Electrical Machines I,Derive EMF Equation of a Single Phase Transformer.,Electrical & Power,May 2023,2023,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0124,Electrical,3,Electrical Machines I,  Derive EMF Equation of a Single Phase Transformer.  ,Electrical & Power,Dec 2021,2021,5,Numerical,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0125,Electrical,3,Electrical Machines I,Derive EMF Equation of a Single Phase Transformer.,Electrical & Power,May 2025,2025,5,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0126,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,May 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0127,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,May 2024,2024,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0128,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,Dec 2022,2022,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0129,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,May 2023,2023,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0130,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0131,Civil,3,Strength of Materials,Draw Stress Strain Curve for ductile material and mark salient points.,Civil & Structural,Dec 2023,2023,5,Short Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0001,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2023,2023,10,Long Answer,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0002,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2022,2022,2,Short,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0003,CE,3,Data Structures,Explain QuickSort algorithm with time complexity analysis.,Data Structures & Trees,Dec 2024,2024,10,Derivation,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0004,CE,3,Data Structures,  Differentiate between Stack and Queue with applications.  ,Data Structures & Trees,May 2025,2025,10,Diagram,simulated_mu_exam_history,synthetic_simulation
+PYQ-SIM-0005,CE,3,Data Structures,Differentiate between Stack and Queue with applications.,Data Structures & Trees,Dec 2023,2023,2,Definition,simulated_mu_exam_history,synthetic_simulation

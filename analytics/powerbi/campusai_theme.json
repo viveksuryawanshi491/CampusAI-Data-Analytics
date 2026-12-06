@@ -1,0 +1,57 @@
+{
+  "name": "CampusAI Analytics Theme",
+  "dataColors": [
+    "#7C3AED",
+    "#06B6D4",
+    "#10B981",
+    "#F59E0B",
+    "#EC4899",
+    "#3B82F6",
+    "#F97316",
+    "#A855F7"
+  ],
+  "background": "#050A18",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#7C3AED",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "maximum": "#06B6D4",
+  "center": "#7C3AED",
+  "minimum": "#1E293B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0F172A" } },
+            "transparency": 10
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#334155" } },
+            "radius": 12
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "fontSize": 13
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#050A18" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

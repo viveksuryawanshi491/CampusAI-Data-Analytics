@@ -1,0 +1,81 @@
+{
+  "executed_at": "2026-12-06T17:36:17.844302",
+  "tables": {
+    "pyq_questions": {
+      "raw_rows": 214,
+      "clean_rows": 209,
+      "duplicates_removed": 5,
+      "missing_before": {
+        "raw_pyq_id": 0,
+        "branch_id": 0,
+        "semester": 0,
+        "subject_name": 0,
+        "question_text": 0,
+        "topic": 0,
+        "exam_session": 0,
+        "exam_year": 78,
+        "marks": 84,
+        "question_type": 0,
+        "source_file": 0,
+        "data_origin": 0
+      },
+      "simulated_marks_imputed_with_numpy_median": 6,
+      "numpy_median_marks_used": 5
+    },
+    "students": {
+      "raw_rows": 120,
+      "clean_rows": 120,
+      "duplicates_removed": 0
+    },
+    "student_activity": {
+      "raw_rows": 1806,
+      "clean_rows": 1800,
+      "duplicates_removed": 6,
+      "missing_before": {
+        "activity_id": 0,
+        "student_id": 0,
+        "branch_id": 0,
+        "feature_name": 0,
+        "action_type": 0,
+        "subject_name": 53,
+        "session_duration_sec": 60,
+        "event_timestamp": 0,
+        "data_origin": 0
+      },
+      "subjects_imputed": 52,
+      "durations_imputed_with_numpy_median": 59
+    },
+    "search_logs": {
+      "raw_rows": 438,
+      "clean_rows": 434,
+      "duplicates_removed": 4
+    },
+    "ai_requests": {
+      "raw_rows": 1405,
+      "clean_rows": 1400,
+      "duplicates_removed": 5,
+      "missing_before": {
+        "request_id": 0,
+        "student_id": 0,
+        "feature_name": 0,
+        "provider": 0,
+        "model_name": 0,
+        "status": 0,
+        "error_type": 1308,
+        "response_time_ms": 23,
+        "tokens_used": 0,
+        "requested_at": 0,
+        "data_origin": 0
+      },
+      "negative_or_missing_latencies_imputed": 37,
+      "provider_numpy_medians_ms": {
+        "Groq": 639.17,
+        "Gemini": 1805.03,
+        "OpenAI": 1476.66
+      }
+    },
+    "subjects": {
+      "clean_rows": 193
+    }
+  }
+}

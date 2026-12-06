@@ -1,0 +1,4 @@
+provider,model_name,total_requests,share_pct,success_rate_pct,mean_latency_ms,median_latency_ms,p95_latency_ms
+Groq,llama-3.3-70b-versatile,790,56.43,94.43,699.07,639.17,1036.44
+OpenAI,gpt-4o-mini,344,24.57,90.7,1574.56,1476.66,2268.15
+Gemini,gemini-pro,266,19.0,92.11,1865.17,1805.03,2757.19
